@@ -39,7 +39,6 @@
 ## 4. Data Kuantitatif Pendukung
 |Indikator | Nilai/Baseline | Sumber Data | Tanggal |
 |---|---|---|---|
-
 | [Rata-rata waktu transaksi perpelanggan] | [90-180 detik]        | [Wawancara]  | [23 Oktober 2026]|
 | [Durasi rekapitulasi penjualan harian]   | [30-45 menit/shif]    | [Observasi]  | [9 Oktober 2026] |
 | [Frekuensi kesalahan pencatatan /selisih]| [1-2 kali per minggu] | [Observasi]  | [9 Oktober 2026] |
