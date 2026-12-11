@@ -1,7 +1,7 @@
 # D4 — Reflection & Portfolio
 
-**Project**: Digital Problem Framing Mini Project — [Nama Unit Usaha]
-**Tim**: [Nama anggota] | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
+**Project**: Digital Problem Framing Mini Project — [Laundry wash smile]
+**Tim**: [1. Felyna Irma Najwa (2600016005)  2. Fira Safitri (2600016042)  3. Aulia Safitri (2600016030)  4. Ni'mah Laeli Sundari (2600016004)] | **Tanggal**: [DD/MM/YYYY] | **Versi**: [v1.0]
 **Template**: TPL-04
 **MK Owner**: Komunikasi Profesional & Kerja Tim + Bahasa Inggris (co-owner)
 
