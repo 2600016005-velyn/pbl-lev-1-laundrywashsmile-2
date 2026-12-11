@@ -2,6 +2,7 @@
 
 **Project**: Digital Problem Framing Mini Project — Wash Smile Laundry
 - **Tim**:
+|---|---|---|---|---|
 | **Anggota 1** | **Anggota 2** | **Anggota 3** | **Anggota 4** | **Anggota 5** |
 | Aulia Safitri (2600016030) | Difa Lilensia (2600016041) | Fira Safitri (2600016042) | Ni'mah Laeli Sundari (2600016004) | Felyna Irma Najwa (2600016005) |
 - **Tanggal**: 11-11-2026
@@ -17,11 +18,7 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| **User Story 1 Pembukuan dan Pembayaran** | 
-- ●	Sebagai (As a): staff Shift Wash Smile Laundry
-- ●	Saya ingin (I want to): mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi
-- ●	Sehingga (So that): waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik.
-| Tinggi |
+| **User Story 1 Pembukuan dan Pembayaran** | Sebagai (As a): staff Shift Wash Smile Laundry, Saya ingin (I want to): mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga (So that): waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik.| Tinggi |
 | 2 | | |
 | 3 | | |
 | 4 | *(tambah jika perlu)* | |
