@@ -38,24 +38,24 @@
 - **Asumsi yang dipakai**: Bukti Transaksi Berbasis ID/Resi digital pelanggan mendapatkan kode ID transaksi (resi) dari layar terminal sebagai bukti sah untuk pengambilan barang, menggantikan nota kertas fisik,dan memuahkan staf untuk mempersingkat waktu dalam pencatatan
 ## 4. Data Kuantitatif Pendukung
 |Indikator | Nilai/Baseline | Sumber Data | Tanggal |
-|---|---|---|---|
-| [Rata-rata waktu transaksi perpelanggan] | [90-180 detik] | [wawancara] | [23 oktober 2026] |
-| [Durasi rekapitulasi penjualan harian] | [30-45 menit/shif] | [observasi] | [ 9 oktober 2026] |
-| [Frekuensi kesalahan pencatatan /selisih]| |[1-2 kali per minggu] | |[observasi] | [ 9 oktober 2026] |
-| [Jumlah pelanggan pada jam sibuk] | [ 15-25 /hari] | [wawancara] | [23-10-2026] |                    |
+
+| Rata-rata waktu transaksi perpelanggan | 90-180 detik        | Wawancara  | 23 Oktober 2026|
+| Durasi rekapitulasi penjualan harian   | 30-45 menit/shif    | Observasi  | 9 Oktober 2026 |
+| Frekuensi kesalahan pencatatan /selisih| 1-2 kali per minggu | Observasi  | 9 Oktober 2026 |
+| Jumlah pelanggan pada jam sibuk        | 15-25 /hari         | Wawancara  | 23 Oktober 2026|
 
 ## 5. Pernyataan Kebutuhan Awal (ringkasan ke D2)
 
-- Kebutuhan inti yang akan dijawab prototipe: [3–5 butir]
+- Kebutuhan inti yang akan dijawab prototipe: 3–5 butir
 - (1). sistem kasir python CLI
 - (2). web remainder
 - (3). flowchart dan kode pemrograman
 
 ## 6. Daftar Rujukan / Bukti
 
-- [Observasi lapangan tanggal 9 oktober 2026]
-- [Wawancara pemilik tanggal 23 oktober 2026]
-- [Dokumen pendukung lainnya : https://drive.google.com/drive/folders/1mmEbSTEgC5r-RTSoJOhpEYLla53vEIda]
+- Observasi lapangan tanggal 9 oktober 2026
+- Wawancara pemilik tanggal 23 oktober 2026
+- Dokumen pendukung lainnya : https://drive.google.com/drive/folders/1mmEbSTEgC5r-RTSoJOhpEYLla53vEIda
 
 ---
 
