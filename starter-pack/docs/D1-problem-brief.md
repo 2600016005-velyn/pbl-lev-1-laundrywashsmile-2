@@ -1,7 +1,8 @@
  # D1 — Problem Brief
 
 **Project**: Digital Problem Framing Mini Project — Wash Smile Laundry
-**Tim**: |Aulia Safitri (2600016030) | Felyna Irma Najwa (2600016005) | Fira Safitri (2600016042) | Difa Lilensia (2600016041) | Ni'mah Laeli Sundari (2600016004) | 
+**Tim**: |Aulia Safitri (2600016030) | Felyna Irma Najwa (2600016005) | Fira Safitri (2600016042) | Difa Lilensia (2600016041) | Ni'mah Laeli Sundari (2600016004) |
+|---|---|---|---|---|
 **Tanggal**: 11 november 2026 |
 **Versi**: v1.0 |
 **Template**: TPL-01 |
