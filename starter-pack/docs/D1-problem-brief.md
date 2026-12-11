@@ -38,6 +38,7 @@
 - **Asumsi yang dipakai**: Bukti Transaksi Berbasis ID/Resi digital pelanggan mendapatkan kode ID transaksi (resi) dari layar terminal sebagai bukti sah untuk pengambilan barang, menggantikan nota kertas fisik,dan memuahkan staf untuk mempersingkat waktu dalam pencatatan
 ## 4. Data Kuantitatif Pendukung
 |Indikator | Nilai/Baseline | Sumber Data | Tanggal |
+[...][...][...][...][...]
 
 | [Rata-rata waktu transaksi perpelanggan] | [90-180 detik]        | [Wawancara]  | [23 Oktober 2026]|
 | [Durasi rekapitulasi penjualan harian]   | [30-45 menit/shif]    | [Observasi]  | [9 Oktober 2026] |
