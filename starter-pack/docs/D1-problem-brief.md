@@ -1,7 +1,7 @@
  # D1 — Problem Brief
 
-**Project**: Digital Problem Framing Mini Project — [Wash Smile Laundry]
-**Tim**: Aulia Safitri (2600016030), Felyna Irma Najwa (2600016005), Fira Safitri (2600016042), Difa Lilensia (2600016041), Ni'mah Laeli Sundari (2600016004) | **Tanggal**: [11 november 2026] | **Versi**: [v1.0]
+**Project**: Digital Problem Framing Mini Project — Wash Smile Laundry
+**Tim**: Aulia Safitri (2600016030), Felyna Irma Najwa (2600016005), Fira Safitri (2600016042), Difa Lilensia (2600016041), Ni'mah Laeli Sundari (2600016004) | **Tanggal**: 11 november 2026 | **Versi**: v1.0
 **Template**: TPL-01
 
 > **Petunjuk**: Hapus teks dalam `[...]` dan huruf miring setelah diisi.
@@ -11,7 +11,7 @@
 
 ## 1. Profil Organisasi / Unit Usaha
 
-- **Nama unit usaha**: [Wash Smile Laundry]
+- **Nama unit usaha**: Wash Smile Laundry
 - **Jenis usaha / layanan**: Jasa Laundry Kiloan & Satuan
 - **Lokasi**: Jl. Patih Singoranu Ruko A No. 171, Kragilan, Tamanan, Kec. Banguntapan, Kab. Bantul, D.I. Yogyakarta 55191 (±400 meter di belakang Kampus 4 UAD)
 - **Deskripsi singkat operasional**: Kegiatan operasional meliputi penerimaan pakaian, proses pencucian, pengeringan, penyetrikaan, hingga pengemasan dan penyerahan kepada pelanggan , Pelanggan, 07.00-23.00
@@ -30,13 +30,13 @@
 **Diselesaikan dalam proyek ini**: Dalam proyek ini kita menggunakan sistem nota secara digital dengan menggunakan kode program kasir & manajemen laundry berbasis python (CLI)     
 - **Tidak diselesaikan (dan alasan)**: Sistem tidak mencakup layanan pengantaran pakaian ke rumah pelanggan, karena hal tersebut merupakan kebijakan operasional di luar sistem.
 - **Asumsi yang dipakai**: Bukti Transaksi Berbasis ID/Resi digital pelanggan mendapatkan kode ID transaksi (resi) dari layar terminal sebagai bukti sah untuk pengambilan barang, menggantikan nota kertas fisik,dan memuahkan staf untuk mempersingkat waktu dalam pencatatan
-## 4. Data Kuantitatif Pendukung|
+## 4. Data Kuantitatif Pendukung
 |Indikator | Nilai/Baseline | Sumber Data | Tanggal |
 |---|---|---|---|
-| [rata-rata waktu transaksi perpelanggan] | [90-180 detik] | [wawancara] | [23 oktober 2026] |
-| [durasi rekapitulasi penjualan harian] | [30-45 menit/shif] | [observasi] | [ 9 oktober 2026] |
-| [ frekuensi kesalahan pencatatan /selisih] |[1-2 kali per minggu] | |[observasi] | [ 9 oktober 2026] |
-| [ jumlah pelanggan pada jam sibuk] | [ 15-25 /hari] | [wawancara] | [23-10-2026] |
+| [Rata-rata waktu transaksi perpelanggan] | [90-180 detik] | [wawancara] | [23 oktober 2026] |
+| [Durasi rekapitulasi penjualan harian] | [30-45 menit/shif] | [observasi] | [ 9 oktober 2026] |
+| [Frekuensi kesalahan pencatatan /selisih]| |[1-2 kali per minggu] | |[observasi] | [ 9 oktober 2026] |
+| [Jumlah pelanggan pada jam sibuk] | [ 15-25 /hari] | [wawancara] | [23-10-2026] |                    |
 
 ## 5. Pernyataan Kebutuhan Awal (ringkasan ke D2)
 
