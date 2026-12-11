@@ -10,7 +10,7 @@
 
 ## Problem
 
-[Menjelaskan masalah utama yang ditemukan di unit usaha. Siapa yang terdampak? Seberapa sering masalah terjadi? Sertakan data singkat sebagai bukti.]
+[At [Wash Smile Laundry], the manual recording of transactions and inventory—where every transaction is handwritten in a ledger at the cashier’s counter—creates operational bottlenecks. These include slow transaction processing (60 seconds per customer), delays in restocking due to a 3% monthly inventory discrepancy (which fluctuates), and a daily reconciliation process for the business owner that takes 10–30 minutes each day. This situation hinders operational efficiency and limits the potential for revenue growth.]
 
 ## Solution
 
