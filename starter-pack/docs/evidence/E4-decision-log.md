@@ -1,6 +1,6 @@
 # E4 — Decision Log
 
-**Project**: Digital Problem Framing Mini Project — [Nama Unit Usaha]
+**Project**: Digital Problem Framing Mini Project — [Wash Smile Loundry]
 **Periode**: Minggu 1–16 | **Template**: TPL-08
 **Worksheet terkait**: WS15
 
@@ -12,7 +12,7 @@
 
 | # | Tanggal | Keputusan | Alternatif yang Dipertimbangkan | Alasan | Konsekuensi |
 |---|---|---|---|---|---|
-| 1 | | | | | |
+| 1 | 2026-10-9|Tim kami memilih Wash Smile Loundry untuk dijadikan objek study | Tempat Loundry lain disekitar kampus | Lokasinya terjangkau dekat dari kampus dan Staff Loundry yang ramah, informatif, dan bersedia untuk diwawancarai | Staff yang sesekali sibuk di jam yang tidak menentu|
 | 2 | | | | | |
 | 3 | | | | | |
 | 4 | | | | | |
