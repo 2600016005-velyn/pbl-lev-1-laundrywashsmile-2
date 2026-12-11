@@ -14,8 +14,7 @@
 
 ## Solution
 
-[Menjelaskan prototipe program sederhana yang dibangun. Apa bentuknya (CLI)? Bagaimana cara kerjanya? Menu apa saja yang tersedia?][Prototipe CLI berbasis Python mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik yang lebih membantu kasir untuk lebih cepat menyelesaikan transaksi ke file data transaksi.csv.
-][]
+[Menjelaskan prototipe program sederhana yang dibangun. Apa bentuknya (CLI)? Bagaimana cara kerjanya? Menu apa saja yang tersedia?][The Python-based CLI prototype digitally records laundry intake transactions—both by weight and by individual item—while validating washing machine capacity (a maximum of 8 kg per machine, adhering to a "one machine, one customer" policy). It also automatically and precisely calculates total service charges and change due. This reduces service time at the checkout counter significantly—from 60–90 seconds down to less than 30 seconds per customer—and eliminates the risk of errors in calculating charges or physical change, enabling cashiers to complete transactions and save the data to a `transactions.csv` file much more efficiently.][]
 
 ## Evidence
 
