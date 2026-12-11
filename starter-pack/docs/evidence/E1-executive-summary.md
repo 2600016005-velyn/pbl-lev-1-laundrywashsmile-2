@@ -14,7 +14,8 @@
 
 ## Solution
 
-[Menjelaskan prototipe program sederhana yang dibangun. Apa bentuknya (CLI)? Bagaimana cara kerjanya? Menu apa saja yang tersedia?]
+[Menjelaskan prototipe program sederhana yang dibangun. Apa bentuknya (CLI)? Bagaimana cara kerjanya? Menu apa saja yang tersedia?][Prototipe CLI berbasis Python mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik yang lebih membantu kasir untuk lebih cepat menyelesaikan transaksi ke file data transaksi.csv.
+][]
 
 ## Evidence
 
