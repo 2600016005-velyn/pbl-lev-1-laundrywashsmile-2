@@ -2,6 +2,7 @@
 
 **Project**: Digital Problem Framing Mini Project — Wash Smile Laundry
 **Tim**:
+| Anggota 1 | Anggota 2 | Anggota 3 | Anggota 4 | Anggota 5 |
 |---|---|---|---|---|
 | Aulia Safitri (2600016030) | Felyna Irma Najwa (2600016005) | Fira Safitri (2600016042) | Difa Lilensia (2600016041) | Ni'mah Laeli Sundari (2600016004) |
 
