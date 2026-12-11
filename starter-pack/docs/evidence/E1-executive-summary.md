@@ -1,7 +1,7 @@
 # E1 — Executive Summary (Bahasa Inggris)
 
-**Project**: Digital Problem Framing Mini Project — [Nama Unit Usaha]
-**Tanggal**: [DD/MM/YYYY] | **Template**: TPL-05
+**Project**: Digital Problem Framing Mini Project — [Washsmile laundry]
+**Tanggal**: [11 desember 2026] | **Template**: TPL-05
 **Worksheet terkait**: WS14
 
 > **Petunjuk**: Tulis dalam bahasa Inggris, **150–250 kata**. Bagian ini menjadi bagian dari D4.
