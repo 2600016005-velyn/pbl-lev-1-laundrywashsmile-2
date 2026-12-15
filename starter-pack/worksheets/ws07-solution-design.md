@@ -27,8 +27,8 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 | **Lapisan Arsitektur**                           | **Komponen Solusi Tim**                                                                                                                                                                                                                                                                 | **Keterangan & Batasan**                                                                                                        |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **1\. Process Layer** _(Alur Kerja To-Be)_       | 1. Kasir input data pelanggan  2. cek berat (jika lebih dari 8 kg, dibagi ke mesin lain) 3. Terima pembayaran tunai atau QRIS 4. Potong stok (beri peringatan jika stok menipis) 5. Kasir melakukan rekapitulasi harian | |
-| **2\. Data Layer** _(Struktur Data Logis)_       |      |  |
-| **3\. Application Layer** _(Modul Program)_      |      |  |
+| **2\. Data Layer** _(Struktur Data Logis)_       | 1. Data pelanggan 2. Data transaksi 3. Data layanan 4. Data stok 5. Data restock 6. Data rekap       |  |
+| **3\. Application Layer** _(Modul Program)_      | 1.     |  |
 | **4\. Infrastructure Layer** _(Perangkat Fisik)_ |      |  |
 
 #### **3\. SPESIFIKASI IPO (INPUT - PROCESSING - OUTPUT - STORAGE - CONTROL)**
