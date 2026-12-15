@@ -33,21 +33,100 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 #### **3\. SPESIFIKASI IPO (INPUT - PROCESSING - OUTPUT - STORAGE - CONTROL)**
 
-##### **Fitur Fungsional Utama 1: Pencatatan Transaksi Kasir, Validasi Beban Mesin & Pengurangan Stok Otomatis**
+##### **Fitur Fungsional Utama 1: Pembukuan dan Pembayaran**
 
-- **Input:** ID Transaksi (auto-generate TRX-XXX), Nama Pelanggan, Nomor HP/WhatsApp, Pilihan Kode Layanan (1: Cuci Setrika Reguler Rp 4.500/kg; 2: Setrika Saja Rp 3.500/kg; 3: Cuci Kering Rp 3.000/kg; 4: Express Cuci Setrika Rp 7.000/kg), Berat Cucian (kg), Nominal Uang Pembayaran Tunai (Rp).
-- **Processing:** (1) Validasi berat cucian: jika berat_kg > 8.0 kg, berikan peringatan aturan 1 mesin 1 pelanggan (maks 8 kg) dan sarankan split 2 nota; (2) Hitung subtotal = berat_kg \* tarif_layanan; (3) Cek nominal pembayaran: validasi uang_bayar >= subtotal; hitung uang_kembali = uang_bayar - subtotal; (4) Hitung konsumsi bahan baku: deterjen_terpakai = berat_kg \* 100 ml, pewangi_terpakai = berat_kg \* 50 ml; (5) Potong sisa stok pada data persediaan; (6) Generate record transaksi baru dengan timestamp.
-- **Output:** Struk Nota Digital pada layar terminal kasir (menampilkan ID Transaksi, Tanggal/Jam, Nama Pelanggan, Jenis Layanan, Berat Cucian, Total Tagihan, Uang Bayar, Kembalian, Status "Dalam Proses Pencucian"), serta notifikasi peringatan jika sisa stok deterjen/pewangi mendekati batas minimum.
-- **Storage:** Menambahkan baris rekaman baru ke file data transaksi.csv (Append mode), dan memperbarui sisa volume deterjen dan pewangi pada file stok_bahan.csv (Overwrite mode).
-- **Control (Error Handling):** (1) Validasi tipe data numerik pada berat dan uang bayar menggunakan blok try-except ValueError; (2) Pengecekan nominal pembayaran: jika uang_bayar < subtotal, tolak transaksi dan tampilkan pesan: "ERROR: Uang pembayaran kurang Rp \[selisih\]! Silakan input ulang"; (3) Pengecekan stok: jika sisa stok bahan baku < konsumsi transaksi, tampilkan notifikasi peringatan "PERINGATAN: Stok bahan baku menipis / tidak mencukupi!".
+- **Input:**
+- Data pelanggan : nomor HP dan nama
+- Data transaksi & layanan : jenis layanan (kiloan atau satuan), berat cucian (kg), jumlah item (untuk satuan), tarif per kg / tarif per item, serta batas kapasitas mesin (maksimal 8 kg).
+- Data pembayaran :  metode pembayaran (tunai atau QRIS), nominal bayar, total tagihan, kembalian, dan status pembayaran QRIS (berhasil atau tidak berhasil).
 
-##### **Fitur Fungsional Utama 2: Rekapitulasi Laporan Finansial & Operasional Harian Otomatis**
+- **Processing:**
+- Mulai
+- Input data pelanggan seperti nomer hp dan nama
+- Input transaksi berisi layanan kiloan (berat(kg))/satuan (jumlah item)
+- Jika kiloan dan beratnya lebih dari 8 kg maka bagi ke mesin lain karena kapasitas per mesin maksimal 8 kg 
+- Tarif kiloan berat dikali tarif perkilo
+- jika tidak lebih dari 8 kg maka langsung ke tarif kiloan yaitu berat dikali tarif per kg
+- Jika bukan kiloan maka tarif satuan dengan jumlah item dikali tarif per item 
+- lalu hitung total tagihan 
+- Konfirmasi total ke pelanggan 
+- Terima pembayaran tunai atau QRIS 
+- Jika tunai maka hitung kembalian bayar dan total
+- Jika QRIS maka verifikasi QRIS status pembayaran 
+- Jika pembayaran QRIS berhasil maka simpan transaksi 
+- Jika pembayaran QRIS tidak berhasil maka dibatalkan 
+- Simpan transaksi dan buat nota
+- Serahkan nota ke pelanggan 
+- Selesai
 
-- **Input:** Pilihan menu rekapitulasi, parameter tanggal pelaporan (default: tanggal berjalan hari ini dari modul datetime).
-- **Processing:** (1) Baca (read) seluruh data rekaman dari transaksi.csv; (2) Filter data berdasarkan tanggal yang dipilih; (3) Lakukan agregasi perhitungan: akumulasi total omzet pendapatan (sum total_biaya), akumulasi total beban cucian (sum berat_kg), hitung frekuensi transaksi (count transaksi), dan klasifikasi transaksi per paket layanan; (4) Baca data sisa stok bahan baku dari stok_bahan.csv.
-- **Output:** Tampilan Laporan Rekapitulasi Harian Kasir di layar terminal yang terformat rapi berupa tabel ringkasan per transaksi, Total Omzet Hari Ini (Rp), Total Beban Cucian Diproses (Kg), Rata-rata Nilai Transaksi, dan Sisa Persediaan Bahan Baku (Deterjen & Pewangi).
-- **Storage:** Membaca (Read-only) file data transaksi.csv dan stok_bahan.csv, serta mengekspor ringkasan laporan ke file rekap_harian_YYYYMMDD.txt jika kasir memilih opsi cetak laporan.
-- **Control (Error Handling):** (1) Cek keberadaan file: jika file transaksi.csv belum ditemukan atau belum ada transaksi pada tanggal tersebut, tampilkan pesan informatif: "INFO: Belum ada transaksi yang tercatat untuk tanggal \[tanggal\]"; (2) Penanganan PermissionError jika file CSV sedang dibuka di aplikasi spreadsheet luar.
+- **Output:**
+- Total tagihan
+- Info kembalian (jika membayar tunai) atau status pembayaran QRIS (berhasil / dibatalkan jika tidak berhasil).
+- Nota / struk transaksi
+
+- **Storage:** 
+- **Control (Error Handling):** 
+
+##### **Fitur Fungsional Utama 2: Manajemen Stok Deterjen / Pewangi**
+
+- **Input:**
+- Berat cucian (kg)
+- Takaran per kg
+- Batas ROP
+- Data restock : jumlah, tanggal, dan supplier
+
+- **Processing:**
+- Mulai 
+- Input transaksi berat cucian per kg
+- Jika berhasil langsung hitung konsumsi per kg dikali takaran per kg
+- Jika tidak berhasil maka stok tidak berubah 
+- Hitung konsumsi per kg dikali takaran deterdper kg
+- Jika stok deterjen/pewangi cukup maka lanjut lalu potong stok per kg dikali takaran per kg
+-Jika stok deterjen/pewangi tidak cukup maka catat kekurangan stok dan beri peringatan 
+- Cek sisa deterjen/pewangi
+- Jika stok deterjen/pewangi masih ada maka lanjut kebawah dan transaksi selesai 
+- Jika stok deterjen/pewangi menipis maka kirim notifikasi hanya sekali
+- Terima notifikasi stok deterjen/pewangi menipis
+- Catat restock yaitu jumlah, tanggal, dan supplier 
+- Tambah stok deterjen/pewangi 
+- Status aman dan reset notifikasi 
+- Selesai
+
+- **Output:**
+- Notifikasi stok menipis
+- Peringatan kekurangan stok
+- Catatan restock
+- Informasi status stok
+
+- **Storage:** 
+- **Control (Error Handling):**
+
+##### **Fitur Fungsional Utama 2: Rekap Harian**
+
+-**Input:** 
+- Tanggal
+- Data transaksi dengan kriteria status berhasil dan per shift
+- Data hasil ringkasan : omzet, tunai vs QRIS, kas, total kg, dan jumlah transaksi
+
+-**Processing:**
+- Mulai
+- Buka rekap harian lalu pilih tanggal 
+- Ambil data transaksi dengan status berhasil, per sift 
+- Hitung seluruh ringkas omzet, tunai, QRIS, total kg, dan jumlah transaksi 
+- Susun laporan rekap
+- Lihat hasil rekap lalu periksa omzet dan kas
+- Kemudian jika perlu dicetak dibuat dokumen cetak format rekap harian
+- Jika tidak, hanya dilihat saja
+- Terima cetakan lalu bagikan ke pemilik usaha
+- Selesai
+  
+-**Output:**
+- Laporan rekap harian
+- Dokumen cetak
+
+-**Storage:**
+-**Control (Error Handling):**
+
 
 #### **4\. DIAGRAM ALIR (FLOWCHART) LOGIKA PROGRAM**
 
