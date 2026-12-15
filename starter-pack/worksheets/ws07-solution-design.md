@@ -93,4 +93,5 @@ Tuliskan kode semu terstruktur (_pseudocode_) untuk modul logika utama solusi An
 
 Tanggal Pengesahan: 06 November 2026  
 Tanda Tangan Phase Lead 4 (Design): Aulia Safitri — 2600016030 ([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/f453989b4b9d7aba6ae867b69eb74bd167c3c803/starter-pack/assets/WhatsApp%20Image%202026-12-06%20at%2012.30.31.jpeg))
+
 Tanda Tangan Dosen Pembimbing / Coach: Imam Azhari, S.Si., M.Cs. \[ X \] Approved
