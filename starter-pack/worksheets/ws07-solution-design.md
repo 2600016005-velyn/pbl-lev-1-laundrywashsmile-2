@@ -26,10 +26,10 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 | **Lapisan Arsitektur**                           | **Komponen Solusi Tim**                                                                                                                                                                                                                                                                 | **Keterangan & Batasan**                                                                                                        |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **1\. Process Layer** _(Alur Kerja To-Be)_       | 1. Kasir input data pelanggan  2. cek berat (jika lebih dari 8 kg, dibagi ke mesin lain) 3. Potong stok (beri peringatan jika stok menipis) | Memangkas durasi pelayanan kasir dari 60–90 detik menjadi < 30 detik; mengeliminasi salah hitung kembalian dan rekap manual.    |
-| **2\. Data Layer** _(Struktur Data Logis)_       |     | Format tabel relasional sederhana berbasis CSV yang mudah diakses, disimpan lokal, dan kompatibel dibuka di Microsoft Excel. |
-| **3\. Application Layer** _(Modul Program)_      |      | Antarmuka berbasis CLI interaktif dengan penanganan eksepsi (try-except) untuk mencegah program crash saat kasir salah input.   |
-| **4\. Infrastructure Layer** _(Perangkat Fisik)_ |      | Berjalan sepenuhnya secara offline (mandiri di meja kasir) tanpa dependensi server cloud eksternal atau koneksi internet wajib. |
+| **1\. Process Layer** _(Alur Kerja To-Be)_       | 1. Kasir input data pelanggan  2. cek berat (jika lebih dari 8 kg, dibagi ke mesin lain) 3. Terima pembayaran tunai atau QRIS 4. Potong stok (beri peringatan jika stok menipis) 5. Kasir melakukan rekapitulasi harian | |
+| **2\. Data Layer** _(Struktur Data Logis)_       |      |  |
+| **3\. Application Layer** _(Modul Program)_      |      |  |
+| **4\. Infrastructure Layer** _(Perangkat Fisik)_ |      |  |
 
 #### **3\. SPESIFIKASI IPO (INPUT - PROCESSING - OUTPUT - STORAGE - CONTROL)**
 
