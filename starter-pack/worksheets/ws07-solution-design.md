@@ -35,7 +35,10 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 ##### **Fitur Fungsional Utama 1: Pembukuan dan Pembayaran**
 
-- **Input:** 1. Data pelanggan : nomor HP dan nama 2. Data transaksi & layanan : jenis layanan (kiloan atau satuan), berat cucian (kg), jumlah item (untuk satuan), tarif per kg / tarif per item, serta batas kapasitas mesin (maksimal 8 kg). 3. Data pembayaran :  metode pembayaran (tunai atau QRIS), nominal bayar, total tagihan, kembalian, dan status pembayaran QRIS (berhasil atau tidak berhasil).
+* **Input:**
+  * 1. Data pelanggan : nomor HP dan nama
+  * 2. Data transaksi & layanan : jenis layanan (kiloan atau satuan), berat cucian (kg), jumlah item (untuk satuan), tarif per kg / tarif per item, serta batas kapasitas mesin (maksimal 8 kg).
+  * 3. Data pembayaran :  metode pembayaran (tunai atau QRIS), nominal bayar, total tagihan, kembalian, dan status pembayaran QRIS (berhasil atau tidak berhasil).
 
 - **Processing:** 1. Mulai 2. Input data pelanggan seperti nomer hp dan nama 3. Input transaksi berisi layanan kiloan (berat(kg))/satuan (jumlah item) 4. Jika kiloan dan beratnya lebih dari 8 kg maka bagi ke mesin lain karena kapasitas per mesin maksimal 8 kg 5. Tarif kiloan berat dikali tarif perkilo 6. jika tidak lebih dari 8 kg maka langsung ke tarif kiloan yaitu berat dikali tarif per kg 7. Jika bukan kiloan maka tarif satuan dengan jumlah item dikali tarif per item 8. lalu hitung total tagihan 9. Konfirmasi total ke pelanggan 10. Terima pembayaran tunai atau QRIS 11. Jika tunai maka hitung kembalian bayar dan total 12. Jika QRIS maka verifikasi QRIS status pembayaran 13. Jika pembayaran QRIS berhasil maka simpan transaksi 14. Jika pembayaran QRIS tidak berhasil maka dibatalkan 15. Simpan transaksi dan buat nota 16. Serahkan nota ke pelanggan 17. Selesai
 
