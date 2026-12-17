@@ -26,10 +26,10 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 | **Lapisan Arsitektur**                           | **Komponen Solusi Tim**                                                                                                                                                                                                                                                                 | **Keterangan & Batasan**                                                                                                        |
 | ------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **1\. Process Layer** _(Alur Kerja To-Be)_       | 1. Kasir input data pelanggan  2. cek berat (jika lebih dari 8 kg, dibagi ke mesin lain) 3. Terima pembayaran tunai atau QRIS 4. Potong stok (beri peringatan jika stok menipis) 5. Kasir melakukan rekapitulasi harian | |
-| **2\. Data Layer** _(Struktur Data Logis)_       | 1. Data pelanggan 2. Data transaksi 3. Data layanan 4. Data stok 5. Data restock 6. Data rekap harian     |  |
-| **3\. Application Layer** _(Modul Program)_      | 1.      |  |
-| **4\. Infrastructure Layer** _(Perangkat Fisik)_ | 1. Laptop/PC kasir 2. Data Internet dan Wi-Fi |  |
+| **1\. Process Layer** _(Alur Kerja To-Be)_       | 1. Kasir input data pelanggan  2. cek berat (jika lebih dari 8 kg, dibagi ke mesin lain) 3. Terima pembayaran tunai atau QRIS 4. Potong stok (beri peringatan jika stok menipis) 5. Kasir melakukan rekapitulasi harian | Pelayanan lebih cepat dan mengurangi kesalahan hitung manual |
+| **2\. Data Layer** _(Struktur Data Logis)_       | 1. Data pelanggan 2. Data transaksi 3. Data layanan 4. Data stok 5. Data restock 6. Data rekap harian | Data ini mencakup seluruh data yang dibutuhkan oleh tiga user story di WS05. |
+| **3\. Application Layer** _(Modul Program)_      | 1. Modul transaksi 2. Modul stok  3. Modul rekap | 1. Menerima data pelanggan dan berat cucian, cek batas 8 kg, proses pembayaran, dan buat nota 2. Mengurangi stok detergen/ pewangi, cek sisa stok, kirim notifikasi menipis, dan catat restock 3. Lihat transaksi yang berhasil, hitung omzet, susun dan tampilkan laporan |
+| **4\. Infrastructure Layer** _(Perangkat Fisik)_ | 1. Laptop/PC kasir 2. Data Internet dan Wi-F | Program dapat berjalan offline di laptop/pc kasir dan tanpa wajib menggunakan internet |
 
 #### **3\. SPESIFIKASI IPO (INPUT - PROCESSING - OUTPUT - STORAGE - CONTROL)**
 
