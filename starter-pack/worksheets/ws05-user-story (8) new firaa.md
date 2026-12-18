@@ -34,7 +34,7 @@ Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada 
 #### **User Story 1 proses transaksi kasir**
 
 - **Sebagai (As a):** staf (Ibu Nandya)
-- **Saya ingin (I want to):** Mencatat data pelanggan lansung secara otomatis dan lebih praktis.
+- **Saya ingin (I want to):** Mencatat data pelanggan lebih cepat dan praktis dengan berat maksimal 8kg per-mesin.
 
 - **Sehingga (So that):** Saya tidak perlu repot menulis di nota berlapis dan meminalisir kesalahan pencacatan data pelanggan.
   
@@ -59,30 +59,30 @@ Susun kriteria penerimaan terstruktur untuk **User Story 1** (mencakup Skenario 
 
 #### **Skenario 1A: Transaksi Penjualan Berhasil (Happy Path)**
 
-- **Diberikan (Given):** Kasir berada pada layar menu transaksi utama aplikasi CLI Wash Smile Laundry, stok deterjen dan pewangi tersedia mencukupi (deterjen > 5.000 ml), dan tarif layanan Reguler Cuci-Setrika adalah Rp 4.500/kg.
-- **Ketika (When):** Kasir menginput nama pelanggan "Fira", nomor HP "081234567890", memilih jenis layanan "1. Cuci Setrika Reguler", memasukkan berat cucian "4.5" kg (sesuai batas kapasitas mesin <= 8 kg), serta memasukkan nominal pembayaran tunai Rp 25.000 (total tagihan Rp 20.250).
-- **Maka (Then):** Sistem memvalidasi transaksi berhasil, menampilkan struk bukti pembayaran digital di layar dengan nomor ID Transaksi (misal: TRX-001), rincian tagihan Rp 20.250, uang bayar Rp 25.000, uang kembalian Rp 4.750, memotong stok deterjen otomatis sebanyak 450 ml (100 ml/kg), dan menyimpan rekaman transaksi ke file data transaksi.csv.
+- **Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih tunai
+- **Ketika (When):** Kasir memasukkan nominal Rp. 25.000
+- **Maka (Then):** Sistem secara otomatis menampilkan "transaksi berhasil"
 
 #### **Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**
 
-- **Diberikan (Given):** kasir memproses transaksi laundry kiloan dengan total tagihan yang dihitung sistem sebesar Rp 36.000 (untuk paket cucian reguler 8.0 kg) pada sistem kasir Wash Smile Laundry.
-- **Ketika (When):** Kasir memasukkan nominal pembayaran tunai sebesar Rp 30.000 (atau jika kasir menginput berat beban cucian melebihi batas maksimal 8.0 kg dalam satu mesin tanpa split nota).
-- **Maka (Then):** Sistem menolak proses penyimpanan transaksi, menampilkan pesan peringatan eror: "ERROR: Nominal pembayaran kurang Rp 6.000! Transaksi dibatalkan / silakan input ulang nominal yang valid", data transaksi tidak disimpan ke file database, dan persediaan stok deterjen tidak berkurang.
+- **Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih QRIS 
+- **Ketika (When):** Pelanggan melakukan scan QRIS tetapi memasukkan nominal Rp. 25.000
+- **Maka (Then):** Sistem secara otomatis menolak  dan menampilkan "GAGAL" 
 
 ### **5\. Workspace C: Catatan Validasi Kebutuhan dengan Mitra (Field Confirmation)**
 
 - **Tanggal Validasi:** 21 Oktober 2026
-- **Narahubung Mitra:** Nandya Aripta Sukma Yanti (Pemilik Wash Smile Laundry)
+- **Narahubung Mitra:** Nandya Aripta Sukma Yanti (staf Wash Smile Laundry)
 - **Hasil Konfirmasi User Story:  
   **\[ X \] Seluruh User Story disetujui mitra  
   \[ √ \] Terdapat penyesuaian/revisi kebutuhan:  
-  Catatan Validasi Lapangan: Pemilik menyetujui dari projek yang kami buat tapi Mitra kami menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
+  Catatan Validasi Lapangan: staf menyetujui dari projek yang kami buat tapi Mitra kami menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
 
 ### **6\. Verifikasi Integritas AI (TPL-07) & Pengesahan**
 
 - **Penggunaan AI Co-pilot:  
-  **Apakah tim menggunakan AI untuk membantu merumuskan skenario Given-When-Then? \[ X \] Ya \[ \] Tidak  
-  (Catatan: ).
+  **Apakah tim menggunakan AI untuk membantu merumuskan skenario Given-When-Then? \[ \] Ya \[X\] Tidak  
+  (Catatan: -).
 
 **Tanda Tangan Tim & Pengesahan Dosen**:
 
