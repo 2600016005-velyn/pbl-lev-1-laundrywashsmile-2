@@ -26,13 +26,13 @@ Keterkaitan Deliverable: **Bahan Utama Deliverable D1 Final (TPL-01) & D2 Draf (
 
 | **Dimensi Metrik**     | **Parameter Kinerja**                                           | **Kondisi Baseline (As-Is)** | **Target Solusi (To-Be)**                  | **Metode Pengukuran**                                |
 | ---------------------- | --------------------------------------------------------------- | ---------------------------- | ------------------------------------------ | ---------------------------------------------------- |
-| Efisiensi (Waktu)      | Durasi pelayanan transaksi per pelanggan                        | 60 – 90 detik / pelanggan    | < 30 detik / pelanggan                     | Stopwatch sampel 10 transaksi kasir                  |
+| Efisiensi (Waktu)      | Durasi pelayanan transaksi per pelanggan                        | 1,5 menit sampai 2 menit /pelanggan    | < 1,5 menit / pelanggan                     |  Mengunakan stopwach waktu observasi pelayanan per pelanggan      |
 | ---                    | ---                                                             | ---                          | ---                                        | ---                                                  |
-| Efisiensi (Waktu)      | Durasi rekapitulasi harian pemilik                              | 10 – 30 menit / malam        | < 5 menit / malam                          | Uji coba langsung eksekusi fitur rekapitulasi harian |
+| Efisiensi (Waktu)      | Durasi rekapitulasi harian pemilik                              |      -      |    < 8 menit/ per-pelanggan     |      -       |
 | ---                    | ---                                                             | ---                          | ---                                        | ---                                                  |
-| Efektivitas (Akurasi)  | Tingkat selisih pencatatan stok bahan baku (deterjen & pewangi) | Selisih 3% / bulan           | Selisih &lt; 1% / bulan (Akurasi &gt; 99%) | Stock opname bulanan (fisik vs log sistem)           |
+| Efektivitas (Akurasi)  | Tingkat selisih pencatatan stok bahan baku (deterjen & pewangi) | -           | selisih < 1% / bulan |    -   |
 | ---                    | ---                                                             | ---                          | ---                                        | ---                                                  |
-| Efektivitas (Kualitas) | Frekuensi kesalahan hitung nota & uang kembalian                | 3 – 5 kali / minggu          | 0 kali / minggu (100% akurat)              | Audit sampel lembar nota transaksi harian            |
+| Efektivitas (Kualitas) | Frekuensi kesalahan hitung nota & uang kembalian                |  1-2 kali / minggu          | 0 kali / minggu         |       -      |
 | ---                    | ---                                                             | ---                          | ---                                        | ---                                                  |
 
 ### **4\. Workspace B: Pemetaan Arsitektur 5 Pilar SI Solusi Awal**
@@ -47,15 +47,15 @@ Keterkaitan Deliverable: **Bahan Utama Deliverable D1 Final (TPL-01) & D2 Draf (
 
 │ • Pengguna Akhir: Staf Kasir / Operasional Shift (input cuci, timbang, print nota)│
 
-│ • Pengelola Data: Pemilik Usaha (Ibu Nandya - audit rekap, restock deterjen) │
+│ • Pengelola Data: staf (Ibu Nandya - , restock deterjen dan pewangi) │
 
 ├────────────────────────────────────────────┤
 
 │ 2. HARDWARE RESOURCES (Perangkat Mesin & Media) │
 
-│ • Perangkat Fisik Input: Keyboard, Mouse PC Kasir & Timbangan Digital Laundry │
+│ • Perangkat Fisik Input:  -    │
 
-│ • Perangkat Fisik Output: Layar Monitor PC Kasir & Printer Struk Thermal 58mm │
+│ • Perangkat Fisik Output: -    │
 
 ├────────────────────────────────────────────┤
 
@@ -69,15 +69,15 @@ Keterkaitan Deliverable: **Bahan Utama Deliverable D1 Final (TPL-01) & D2 Draf (
 
 │ 4. DATA RESOURCES (Struktur Data & Basis Data) │
 
-│ • Data Transaksi: File CSV Transaksi (id_trx, tanggal, nama, kg, tarif, bayar) │
+│ • Data Transaksi: Nomor nota, tanggal transaksi, berat cucian,total harga, metode bayar  │
 
-│ • Data Produk/Stok: File CSV Stok (id_bahan, nama, sisa_ml) & Layanan Laundry │
+│ • Data Produk/Stok: Deterjen dan pewangi  │
 
 ├────────────────────────────────────────────┤
 
 │ 5. NETWORK RESOURCES (Jaringan Communication & Media) │
 
-│ • Konektivitas: Standalone Offline Kasir & Opsi Backup Google Drive / WA │
+│ • Konektivitas: Wifi dan Handphone │
 
 └────────────────────────────────────────────┘
 
@@ -88,7 +88,7 @@ Keterkaitan Deliverable: **Bahan Utama Deliverable D1 Final (TPL-01) & D2 Draf (
 Dengan ini, pemilik / manajer UMKM mitra menyatakan setuju atas rumusan kebutuhan fungsional, target metrik keberhasilan, dan batas cakupan sistem yang dirancang oleh tim mahasiswa.
 
 - **Nama UMKM Mitra:** Wash Smile Laundry
-- **Nama Pemilik / Pengelola:** Nandya Aripta Sukma Yanti
+- **Nama Pemilik / Pengelola:**  Staf Nandya Aripta Sukma Yanti
 - **Tanggal Persetujuan:** 28 Oktober 2026
 
 **Tanda Tangan Persetujuan Mitra**:
@@ -97,9 +97,9 @@ Dengan ini, pemilik / manajer UMKM mitra menyatakan setuju atas rumusan kebutuha
 
 ### **6\. Verifikasi Integritas AI (TPL-07) & Pengesahan**
 
-- **Penggunaan AI Co-pilot:  
-  **Apakah tim menggunakan AI untuk membantu merumuskan metrik BPI / diagram 5 pilar SI? \[ X \] Ya \[ \] Tidak  
-  (Catatan: Bantuan AI Co-pilot digunakan untuk pemetaan taksonomi 5 Pilar Sistem Informasi O'Brien dan benchmarking metrik DMAIC efisiensi-efektivitas. Seluruh angka baseline dan target diselaraskan dengan hasil observasi empiris di Wash Smile Laundry. Formulir TPL-07 dilampirkan).
+- **Penggunaan AI Co-pilot:**
+  **Apakah tim menggunakan AI untuk membantu merumuskan metrik BPI / diagram 5 pilar SI? \[  \] Ya \[ X\] Tidak  
+  (Catatan: ).
 
 **Tanda Tangan Tim & Pengesahan Dosen**:
 
