@@ -14,14 +14,10 @@ Keterkaitan Deliverable: **Bahan Utama Deliverable D2 (System & Solution Design 
 - **Objek UMKM Mitra:** Wash Smile Laundry
 - **Phase Lead 3 (Define):** Difa Lilensia 2600016041 (Mahasiswa C)
 - **Anggota Tim:**
-
-1\. Felyna Irma Najwa (2600016005)
-
-2\. Fira Safitri (2600016042)
-
-3\. Aulia Safitri (2600016030)
-
-4\. Ni'mah Laeli Sundari (2600016004)
+  * 1. Felyna Irma Najwa (2600016005)
+  * 2. Fira Safitri (2600016042)
+  * 3. Aulia Safitri (2600016030)
+  * 4. Ni'mah Laeli Sundari (2600016004)
 
 ### **2\. Landasan Konseptual: Analisis Sistem "What" vs "How"**
 
@@ -37,21 +33,60 @@ Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada 
 
 #### **User Story 1 pembukuan dan pembayaran**
 
-- **Sebagai (As a):** staff Shift Wash Smile Laundry
-- **Saya ingin (I want to):** mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi
-- **Sehingga (So that):** waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik.
+- **Sebagai (As a):** staff Ibu Nadya
+- **Saya ingin (I want to):**
+  * input data pelanggan (nama,HP,layanan,Kg),
+  * Input transaksi berisi layanan kiloan (berat(kg))/satuan (jumlah item),
+  * Jika kiloan dan beratnya lebih dari 8 kg maka bagi ke mesin lain karena kapasitas per mesin maksimal 8 kg ,
+  * Tarif kiloan berat dikali tarif perkilo,
+  * jika tidak lebih dari 8 kg maka langsung ke tarif kiloan yaitu berat dikali tarif per kg,
+  * Jika bukan kiloan maka tarif satuan dengan jumlah item dikali tarif per item ,
+  * lalu hitung total tagihan 
+  * Konfirmasi total ke pelanggan  ,
+  * Terima pembayaran tunai atau QRIS ,
+  * Jika tunai maka hitung kembalian bayar dan total ,
+  * Jika QRIS maka verifikasi QRIS status pembayaran ,
+  * Jika pembayaran QRIS berhasil maka simpan transaksi ,
+  * Jika pembayaran QRIS tidak berhasil maka dibatalkan ,
+  * Simpan transaksi dan buat nota,
+  * Serahkan nota ke pelanggan 
 
-#### **User Story 2 stok barang**
+- **Sehingga (So that):** Memudahkan menginput transaksi pembayaran, serta meminimalisirkan risiko kesalahan perhitungan tarif maupun uang kembalian fisik.
 
-- **Sebagai (As a):** staff laundry
-- **Saya ingin (I want to):** memantau persediaan stok bahan baku (deterjen cair dan pewangi laundry) yang terpotong otomatis secara real-time berdasarkan beban berat cucian setiap transaksi berhasil, serta menerima notifikasi peringatan jika stok menipis di bawah ambang batas minimum (reorder point)
-- **Sehingga (So that):** operasional pencucian tidak pernah terhenti akibat kehabisan bahan baku mendadak, pengadaan stok mandiri lebih terkontrol, dan selisih pencatatan stok bulanan dapat ditekan dari 3% menjadi di bawah 1%.
+#### **User Story 2 Manajemen Stok Deterjen / Pewangi **
 
-#### **User Story 3 pengambilan pakaian**
+- **Sebagai (As a):**  staff Ibu Nadya
+- **Saya ingin (I want to):**
+  * Input transaksi berat cucian per kg
+  * Jika berhasil langsung hitung konsumsi per kg dikali takaran per kg
+  * Jika tidak berhasil maka stok tidak berubah
+  * Hitung konsumsi per kg dikali takaran deterdper kg
+  * Jika stok deterjen/pewangi cukup maka lanjut lalu potong stok per kg dikali takaran per kg
+  * Jika stok deterjen/pewangi tidak cukup maka catat kekurangan stok dan beri peringatan
+  * Cek sisa deterjen/pewangi
+  * Jika stok deterjen/pewangi masih ada maka lanjut kebawah dan transaksi selesai
+  * Jika stok deterjen/pewangi menipis maka kirim notifikasi hanya sekali
+  * Terima notifikasi stok deterjen/pewangi menipis
+  * Catat restock yaitu jumlah, tanggal, dan supplier
+  * Tambah stok deterjen/pewangi
+  * Status aman dan reset notifikasi 
 
-- **Sebagai (As a):** staff Usaha Wash Smile Laundry (Ibu Nandya Aripta Sukma Yanti)
-- **Saya ingin (I want to):** melihat dan mencetak ringkasan laporan rekapitulasi harian (total omzet uang masuk, rincian pembayaran tunai vs QRIS, total akumulasi berat cucian kg, dan jumlah transaksi yang diproses per shift) secara otomatis melalui sistem
-- **Sehingga (So that):** pemilik dan staf tidak perlu lagi merekap tumpukan nota kertas fisik dan menghitung buku kas secara manual selama 10–30 menit setiap malam saat penutupan toko.
+
+- **Sehingga (So that):** pencucian tidak pernah terhenti saat proses pencucian berlangsung akibat kehabisan bahan baku mendadak,dikarenakan pengadaan stok mandiri lebih terkontrol.
+
+#### **User Story 3 Rekap Harian**
+
+- **Sebagai (As a):** staff Ibu Nadya
+- **Saya ingin (I want to):**
+* Buka rekap harian lalu pilih tanggal
+* Ambil data transaksi dengan status berhasil, per sift
+* Hitung seluruh ringkas omzet, tunai, QRIS, total kg, dan jumlah transaksi
+* Susun laporan rekap
+* Lihat hasil rekap lalu periksa omzet dan kas
+* Kemudian jika perlu dicetak dibuat dokumen cetak format rekap harian Jika tidak, hanya dilihat saja
+* Terima cetakan lalu bagikan ke pemilik usaha
+
+- **Sehingga (So that):** pemilik dan staf tidak perlu merekap nota kertas dan menghitung buku kas secara manual selama 10–30 menit setiap malam saat penutupan toko.
 
 ### **4\. Workspace B: Acceptance Criteria Berbasis Skenario (Given-When-Then)**
 
@@ -76,13 +111,13 @@ Susun kriteria penerimaan terstruktur untuk **User Story 1** (mencakup Skenario 
 - **Hasil Konfirmasi User Story:  
   **\[ X \] Seluruh User Story disetujui mitra  
   \[ √ \] Terdapat penyesuaian/revisi kebutuhan:  
-  Catatan Validasi Lapangan: Pemilik menyetujui seluruh kebutuhan fungsional (pencatatan transaksi kasir, pembatasan beban 8 kg per mesin cuci, pemotongan stok deterjen otomatis, dan laporan rekap omzet harian). Mitra menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
+  Catatan Validasi Lapangan: Pemilik menyetujui dari projek yang kami buat tapi Mitra kami menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
 
 ### **6\. Verifikasi Integritas AI (TPL-07) & Pengesahan**
 
 - **Penggunaan AI Co-pilot:  
   **Apakah tim menggunakan AI untuk membantu merumuskan skenario Given-When-Then? \[ X \] Ya \[ \] Tidak  
-  (Catatan: Tim memanfaatkan AI Co-pilot untuk membantu merumuskan skenario Given-When-Then terstruktur dan baku sesuai standar SFIA REQM L2, yang kemudian diverifikasi dan diselaraskan secara empiris dengan alur kerja nyata di outlet Wash Smile Laundry. Formulir TPL-07 disertakan sebagai lampiran).
+  (Catatan: ).
 
 **Tanda Tangan Tim & Pengesahan Dosen**:
 
