@@ -16,10 +16,10 @@
 
 | **Elemen Informasi**          | **Rincian Identitas Kelompok & Mitra** |
 | ----------------------------- | -------------------------------------- |
-| **Nama Kelompok / Kelas**     | \[ Lauvi / A \]                        |
-| **Phase Lead 2 (Frame - M2)** | \[ Fira Safitri (2600016042) \]        |
-| **Nama UMKM Mitra Lapangan**  | \[ Wash Smile Laundry \]               |
-| **Pemilik / Kontak Mitra**    | \[ Nandya Aripta Sukma Yanti \]        |
+| **Nama Kelompok / Kelas**     |  Lauvi / Kelas A                       |
+| **Phase Lead 2 (Frame - M2)** | Fira Safitri (2600016042)              |
+| **Nama UMKM Mitra Lapangan**  |  Wash Smile Laundry                    |
+| **Pemilik / Kontak Mitra**    |  Nandya Aripta Sukma Yanti ( Staf ) / No Hp. 083895130541          |
 
 ## Matriks Problem Framing & Analisis Akar Masalah (Root Cause Analysis)
 
@@ -27,7 +27,7 @@ Gunakan temuan kuantitatif dari WS03 untuk memisahkan antara **Gejala Permukaan 
 
 | **No** | **Kategori Observasi**      | **Gejala Permukaan (_Symptoms_)**                                                    | **Akar Masalah Operasional (_Root Cause_)**                                                             | **Bukti Kuantitatif (_Baseline Data_)** |
 | ------ | --------------------------- | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- | --------------------------------------- |
-| **1**  | **Proses Transaksi Kasir**  | Transaksi masih dicatat manual pada buku laporan.                                    | Kasir belum menggunakan aplikasi kasir digital, sehingga semua transaksi masih ditulis tangan.          | Rata-rata waktu transaksi = 60 detik.   |
+| **1**  | **Proses Transaksi Kasir**  | Transaksi masih dicatat manual pada buku laporan. |           | Rata-rata waktu transaksi = 60 detik.   |
 | **2**  | **Pengelolaan Stok Barang** | Pasokan stok tertunda karena bergantung pada mengiriman dari pemilik usaha.          | Tidak adanya SOP pengadaan barang mandiri oleh staff/ tim.                                              | Selisih stok 3% (**tidak menentu).**    |
 | **3**  | **Rekapitulasi Keuangan**   | Masih mencatat secara manual mengunakan cacatan nota untuk pemasukkan sehari – hari. | Setiap pemasukkan masih melakukan catatan dibuku kas atau cataan nota yang membutuhkan waktu yang lama. | Durasi rekap harian = **10–30 menit**.  |
 
