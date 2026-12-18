@@ -33,7 +33,7 @@ Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada 
 
 #### **User Story 1 pembukuan dan pembayaran**
 
-- **Sebagai (As a):** staff Ibu Nadya
+- **Sebagai (As a):** staf (Ibu Nandya)
 - **Saya ingin (I want to):**
   * input data pelanggan (nama,HP,layanan,Kg),
   * Input transaksi berisi layanan kiloan (berat(kg))/satuan (jumlah item),
