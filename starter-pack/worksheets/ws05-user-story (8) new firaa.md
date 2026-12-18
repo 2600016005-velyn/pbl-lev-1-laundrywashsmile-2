@@ -31,62 +31,27 @@ Dalam tahap _Systems Analysis_, fokus utama tim adalah menentukan **APA (_What_)
 
 Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada D1 / WS04:
 
-#### **User Story 1 pembukuan dan pembayaran**
+#### **User Story 1 proses transaksi kasir**
 
 - **Sebagai (As a):** staf (Ibu Nandya)
-- **Saya ingin (I want to):**
-  * input data pelanggan (nama,HP,layanan,Kg),
-  * Input transaksi berisi layanan kiloan (berat(kg))/satuan (jumlah item),
-  * Jika kiloan dan beratnya lebih dari 8 kg maka bagi ke mesin lain karena kapasitas per mesin maksimal 8 kg ,
-  * Tarif kiloan berat dikali tarif perkilo,
-  * jika tidak lebih dari 8 kg maka langsung ke tarif kiloan yaitu berat dikali tarif per kg,
-  * Jika bukan kiloan maka tarif satuan dengan jumlah item dikali tarif per item ,
-  * lalu hitung total tagihan 
-  * Konfirmasi total ke pelanggan  ,
-  * Terima pembayaran tunai atau QRIS ,
-  * Jika tunai maka hitung kembalian bayar dan total ,
-  * Jika QRIS maka verifikasi QRIS status pembayaran ,
-  * Jika pembayaran QRIS berhasil maka simpan transaksi ,
-  * Jika pembayaran QRIS tidak berhasil maka dibatalkan ,
-  * Simpan transaksi dan buat nota,
-  * Serahkan nota ke pelanggan 
+- **Saya ingin (I want to):** Mencatat data pelanggan lansung secara otomatis dan lebih praktis.
 
-- **Sehingga (So that):** Memudahkan menginput transaksi pembayaran, serta meminimalisirkan risiko kesalahan perhitungan tarif maupun uang kembalian fisik.
+- **Sehingga (So that):** Saya tidak perlu repot menulis di nota berlapis dan meminalisir kesalahan pencacatan data pelanggan.
+  
+#### **User Story 2 pengelolahan stok barang **
 
-#### **User Story 2 Manajemen Stok Deterjen / Pewangi **
+- **Sebagai (As a):**  staf (Ibu Nandya)
+- **Saya ingin (I want to):** Ikut berkonstribusi dalam proses penyentokan barang dan melihat secara lansung agar mengetahui jika stok berkurang.
+ 
+- **Sehingga (So that):** Saya tahu sisa stok yang masih tersedia agar saya bisa segera menyiapkan daftar stok barang sebelum habis saat sedang banyak cucian.
 
-- **Sebagai (As a):**  staff Ibu Nadya
-- **Saya ingin (I want to):**
-  * Input transaksi berat cucian per kg
-  * Jika berhasil langsung hitung konsumsi per kg dikali takaran per kg
-  * Jika tidak berhasil maka stok tidak berubah
-  * Hitung konsumsi per kg dikali takaran deterdper kg
-  * Jika stok deterjen/pewangi cukup maka lanjut lalu potong stok per kg dikali takaran per kg
-  * Jika stok deterjen/pewangi tidak cukup maka catat kekurangan stok dan beri peringatan
-  * Cek sisa deterjen/pewangi
-  * Jika stok deterjen/pewangi masih ada maka lanjut kebawah dan transaksi selesai
-  * Jika stok deterjen/pewangi menipis maka kirim notifikasi hanya sekali
-  * Terima notifikasi stok deterjen/pewangi menipis
-  * Catat restock yaitu jumlah, tanggal, dan supplier
-  * Tambah stok deterjen/pewangi
-  * Status aman dan reset notifikasi 
+#### **User Story 3 Rekapitulasi keuangan**
+
+- **Sebagai (As a):**  staf (Ibu Nandya)
+- **Saya ingin (I want to):** Memasukan pembayaran tunai dan QRIS dengan mudah serta terjumlahkan secara langsung
 
 
-- **Sehingga (So that):** pencucian tidak pernah terhenti saat proses pencucian berlangsung akibat kehabisan bahan baku mendadak,dikarenakan pengadaan stok mandiri lebih terkontrol.
-
-#### **User Story 3 Rekap Harian**
-
-- **Sebagai (As a):** staff Ibu Nadya
-- **Saya ingin (I want to):**
-* Buka rekap harian lalu pilih tanggal
-* Ambil data transaksi dengan status berhasil, per sift
-* Hitung seluruh ringkas omzet, tunai, QRIS, total kg, dan jumlah transaksi
-* Susun laporan rekap
-* Lihat hasil rekap lalu periksa omzet dan kas
-* Kemudian jika perlu dicetak dibuat dokumen cetak format rekap harian Jika tidak, hanya dilihat saja
-* Terima cetakan lalu bagikan ke pemilik usaha
-
-- **Sehingga (So that):** pemilik dan staf tidak perlu merekap nota kertas dan menghitung buku kas secara manual selama 10–30 menit setiap malam saat penutupan toko.
+- **Sehingga (So that):** Proses rekapitulasi keuangan harian jauh lebih cepat tanpa harus menghitung manual satu-persatu.
 
 ### **4\. Workspace B: Acceptance Criteria Berbasis Skenario (Given-When-Then)**
 
