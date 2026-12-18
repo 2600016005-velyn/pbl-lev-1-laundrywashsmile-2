@@ -37,16 +37,16 @@ Susunlah maksimal **10 pertanyaan terarah** yang berfokus menggali alur kerja ha
 | **No** | **Kategori Pertanyaan**      | **Rumusan Pertanyaan Terarah**                                                                                                | **Target Responden**              | **Tujuan Informasi yang Digali**                                                                                                              |
 | ------ | ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------- | --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1      | Profil & Operasional         | Bagaimana pembagian jam operasional dan sistem shift karyawan di Wash Smile Laundry saat ini?                                 | Staf Shift ( ibu nandya) | Untuk mengetahui jadwal buka dan tutup laundry , pembagian jadwal setiap staff laundry.  |
-| 2      | Alur Pelayanan End-to-End    | Bagaimana alur penanganan cucian dari pelanggan menyerahkan pakaian kotor hingga selesai dicuci dan diambil kembali?          | Staf shift ( ibu nandya)                | untuk mengetahui alur pelayanan laundry                       |
-| 3      | Tanggung Jawab Staf          | Apakah ada pembagian divisi kerja yang kaku antara bagian kasir, pencucian mesin, dan setrika?                                | Staf Shift  ( ibu nandya)                      | Untuk mengetahui pembagian kerja setiap staff nya                      |
-| 4      | Media Pencatatan & Nota    | Media apa yang digunakan saat ini untuk mencatat penerimaan cucian dan bagaimana format nota yang diberikan kepada pelanggan? | Staff shift ( ibu nandya )                | untuk mengetahui mekanisme pencatatan/ pembukuan di kasir nya                |
-| 4      | Media Pencatatan & Nota    | Media apa yang digunakan saat ini untuk mencatat penerimaan cucian dan bagaimana format nota yang diberikan kepada pelanggan? | Staff shift ( ibu nandya )                | untuk mengetahui mekanisme pencatatan/ pembukuan di kasir nya                |
-| 5      | Mekanisme Sortir & Mesin    | Bagaimana aturan operasional pencucian mesin agar pakaian antar-pelanggan tidak saling tertukar?                              | Staf shift ( ibu nandya )               | tujuan nya untuk mengetahui proses pencucian pakaian                                |
+| 2      | Alur Pelayanan End-to-End    | Bagaimana alur penanganan cucian dari pelanggan menyerahkan pakaian kotor hingga selesai dicuci dan diambil kembali?          | Staf shift ( ibu nandya)                | Untuk mengetahui alur pelayanan laundry                       |
+| 3      | Tanggung Jawab Staf          | Apakah ada pembagian divisi kerja yang kaku antara bagian kasir, pencucian mesin, dan setrika?                                | Staf Shift  ( Ibu Nandya)                      | Untuk mengetahui pembagian kerja setiap staff nya                      |
+| 4      | Media Pencatatan & Nota    | Media apa yang digunakan saat ini untuk mencatat penerimaan cucian dan bagaimana format nota yang diberikan kepada pelanggan? | Staff shift ( Ibu Nandya )                | Untuk mengetahui mekanisme pencatatan/ pembukuan di kasir nya                |
+| 4      | Media Pencatatan & Nota    | Media apa yang digunakan saat ini untuk mencatat penerimaan cucian dan bagaimana format nota yang diberikan kepada pelanggan? | Staff shift ( Ibu Nandya )                | Untuk mengetahui mekanisme pencatatan/ pembukuan di kasir nya                |
+| 5      | Mekanisme Sortir & Mesin    | Bagaimana aturan operasional pencucian mesin agar pakaian antar-pelanggan tidak saling tertukar?                              | Staf shift ( ibu nandya )               | Tujuan nya untuk mengetahui proses pencucian pakaian                                |
 | 6      | Keluhan & Overload Timbangan | Bagaimana cara staff mengatasi jika ada pelanggan yang membawa pakaian kotor melebihi kapasitas mesin                         | Staf shift ( ibu nandya )             | Untuk mengetahui batas kapasitas mesin                       |
-| 7      | Penanganan Pakaian Tertunda  | Bagaimana prosedur terhadap cucian yang sudah selesai namun tidak kunjung diambil pelanggan              | Staf shift ( ibu nandya)         | untuk megetahui dampak apa yang terjadi jika kapasitas rak penyimpanan nya penuh                                     | 
+| 7      | Penanganan Pakaian Tertunda  | Bagaimana prosedur terhadap cucian yang sudah selesai namun tidak kunjung diambil pelanggan              | Staf shift ( ibu nandya)         | Untuk megetahui dampak apa yang terjadi jika kapasitas rak penyimpanan nya penuh                                     | 
 | 8      | Risiko Kerusakan & Tercecer  | Pada tahapan operasional mana yang memiliki risiko paling tinggi terjadinya pakaian tercecer atau tertukar?                 | Staf shift ( ibu nandya)                  | Untuk mencari tau kapan pakaian rawan tercecer atau tertukar selama proses laundry |
 | 9      | Tarif & Waktu Mesin          | Berapa lama durasi mesin cuci dan pengering serta berapa struktur tarif layanan yang berlaku saat ini?                       | Staf shift                 | Untuk mengetahui lama waktu pencucian dan daftar tarif nya yang berlaku |
-| 10     | Ekspektasi Solusi Sistem     | Bantuan sistem informasi atau otomatisasi apa yang paling diharapkan staf untuk mempermudah operasional harian?   | Staft shift |  untuk mengetahui kebutuhan apa yang di butuh kan oleh mitra |
+| 10     | Ekspektasi Solusi Sistem     | Bantuan sistem informasi atau otomatisasi apa yang paling diharapkan staf untuk mempermudah operasional harian?   | Staft shift |  Untuk mengetahui kebutuhan apa yang di butuh kan oleh mitra |
 
 ## **4\. Lembar Catatan Observasi Alur Kerja As-Is & Data Kuantitatif**
 
@@ -57,18 +57,18 @@ Gunakan lembar ini saat berada di lokasi mitra untuk mencatat secara kronologis 
 - **Langkah 1 (Input Pesanan)**: Pelanggan membawa cucian kotor ke meja kasir. Staf shift menimbang cucian di atas timbangan digital kasir, memastikan beban tidak melampaui kapasitas 8 kg per mesin, dan menanyakan jenis layanan yang dipilih (kiloan dan satuan).
 - **Langkah 2 (Kalkulasi & Pembayaran)**: Staf menghitung total biaya berdasarkan tarif kiloan (Rp 4.500/kg). Pelanggan wajib membayar di awal secara tunai atau scan barcode QRIS . Staf mencatat nama, nomor HP, berat timbangan, dan rincian transaksi di nota berlapis , lalu menyerahkan nota fisik kepada pelanggan.
 - **Langkah 3 (Penyerahan Barang)**:
-   * Pakaian diproses ke mesin cuci (aturan ketat 1 mesin 1 pelanggan,) dipindahkan ke mesin pengering),
-   * di masukkan ke keranjang 
-   * disetrika uap & dilipat rapi 
-   * dikemas plastik bernomor nota 
-   * disimpan di rak cucian siap ambil
-   * lalu staf menanyakan nama pelanggan dan menyerahakan pakaian ke pelanggan
+   * Pakaian diproses ke mesin cuci (aturan ketat 1 mesin 1 pelanggan), lalu dipindahkan ke mesin pengering
+   * Masukkan ke keranjang 
+   * Disetrika uap & dilipat rapi 
+   * Dikemas plastik bernomor nota 
+   * Disimpan di rak cucian siap ambil
+   * Lalu staf menanyakan nama pelanggan dan menyerahakan pakaian ke pelanggan
 - **Langkah 4 (Pencatatan Stok & Rekap)**: Staf memberikan nota berlapis yang sudah dikumpul di hari itu kepada pemilik, lalu pemilik menghitung pemasukkan tunai dan QRIS.
 ### **B. Tabel Pengumpulan Data Kuantitatif Sederhana (Evidence)**
 
 | **Indikator Pengukuran**                     | **Angka Baseline Hasil Observasi**                     | **Satuan / Keterangan**                                                                                                       |
 | -------------------------------------------- | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------- |
-| **Rata-rata Waktu Transaksi per Pelanggan**  | 1,5 menit sampai 2 menit | Diukur ketika melakukan transaksi yaitu, 1. menimbang berat pakaian 2. kasir menanyakan kepada pelanggan menggunakan sabun atau tidak 3. kasir menanyakan jenis pembayaran Qris atau tunai 4. kasir mencatat transaksi ke nota berlapis. |
+| **Rata-rata Waktu Transaksi per Pelanggan**  | 1,5 sampai 2 menit | Diukur ketika melakukan transaksi yaitu, 1. menimbang berat pakaian 2. kasir menanyakan kepada pelanggan menggunakan sabun atau tidak 3. kasir menanyakan jenis pembayaran Qris atau tunai 4. kasir mencatat transaksi ke nota berlapis. |
 | **Durasi Rekapitulasi Penjualan Harian**     | -                               | Belum ada, karena di lakukan oleh pemilik dan staff tidak mengetahui bagaimana proses perekapannya          |
 | **Frekuensi Kesalahan Pencatatan / Selisih** |  –                                   | Menurut hasil observasi dan dari keterangan staff nya tidak ada kesalahan pencatatan atau selisih                  |
 | **Jumlah Pelanggan pada Jam Sibuk**          | -                    | Tidak menentu            |
