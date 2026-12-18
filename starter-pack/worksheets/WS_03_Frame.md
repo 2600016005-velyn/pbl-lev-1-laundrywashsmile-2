@@ -53,11 +53,16 @@ Gunakan lembar ini saat berada di lokasi mitra untuk mencatat secara kronologis 
 
 ### **A. Pemetaan Alur Transaksi As-Is (Kronologis Kronik)**
 
-- **Langkah 1 (Input Pesanan)**: Pelanggan membawa cucian kotor ke meja kasir. Staf shift menimbang cucian di atas timbangan digital kasir, memastikan beban tidak melampaui kapasitas 8 kg per mesin, dan menanyakan jenis layanan yang dipilih (reguler atau express).
-- **Langkah 2 (Kalkulasi & Pembayaran)**: Staf menghitung total biaya berdasarkan tarif kiloan (Rp 4.500/kg). Pelanggan wajib membayar di awal secara tunai atau scan barcode QRIS statis. Staf mencatat nama, nomor kontak, berat timbangan, dan rincian transaksi di buku laporan penerimaan shift, lalu menyerahkan nota fisik kepada pelanggan.
-- **Langkah 3 (Penyerahan Barang)**: Pakaian diproses ke mesin cuci komersial (aturan ketat 1 mesin 1 pelanggan, ±35 menit) → dipindahkan ke mesin pengering konversi gas (±45 menit) → diturunkan ke keranjang sortir individu → disetrika uap & dilipat rapi → dikemas plastik bernomor nota → disimpan di rak cucian siap ambil. Pelanggan mengambil dengan menunjukkan nota fisik.
-- **Langkah 4 (Pencatatan Stok & Rekap)**: Staf mencatat pemakaian detergen dan pewangi pada lembar kontrol harian. Di akhir jam shift atau malam hari saat penutupan toko, staf menghitung total kas fisik dan rekonsiliasi QRIS lalu mencocokkannya dengan buku laporan penerimaan harian per shift (waktu rekapitulasi ±30–45 menit).
-
+- **Langkah 1 (Input Pesanan)**: Pelanggan membawa cucian kotor ke meja kasir. Staf shift menimbang cucian di atas timbangan digital kasir, memastikan beban tidak melampaui kapasitas 8 kg per mesin, dan menanyakan jenis layanan yang dipilih (kiloan dan satuan).
+- **Langkah 2 (Kalkulasi & Pembayaran)**: Staf menghitung total biaya berdasarkan tarif kiloan (Rp 4.500/kg). Pelanggan wajib membayar di awal secara tunai atau scan barcode QRIS . Staf mencatat nama, nomor HP, berat timbangan, dan rincian transaksi di nota berlapis , lalu menyerahkan nota fisik kepada pelanggan.
+- **Langkah 3 (Penyerahan Barang)**:
+   * Pakaian diproses ke mesin cuci (aturan ketat 1 mesin 1 pelanggan,) dipindahkan ke mesin pengering),
+   * di masukkan ke keranjang 
+   * disetrika uap & dilipat rapi 
+   * dikemas plastik bernomor nota 
+   * disimpan di rak cucian siap ambil
+   * lalu staf menanyakan nama pelanggan dan menyerahakan pakaian ke pelanggan
+- **Langkah 4 (Pencatatan Stok & Rekap)**: yStaf memberikan nota berlapis yang sudah dikumpul di hari itu kepada pemilik, lalu pemilik menghitung pemasukkan tunai dan QRIS.
 ### **B. Tabel Pengumpulan Data Kuantitatif Sederhana (Evidence)**
 
 | **Indikator Pengukuran**                     | **Angka Baseline Hasil Observasi**                     | **Satuan / Keterangan**                                                                                                       |
