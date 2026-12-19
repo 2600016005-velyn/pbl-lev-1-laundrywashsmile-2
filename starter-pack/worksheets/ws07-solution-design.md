@@ -33,7 +33,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 #### **3\. SPESIFIKASI IPO (INPUT - PROCESSING - OUTPUT - STORAGE - CONTROL)**
 
-##### **Fitur Fungsional Utama 1: Pembukuan dan Pembayaran**
+##### **Fitur Fungsional Utama 1: Proses transaksi kasir**
 
 * **Input:**
   * Data pelanggan : Nama, No HP.
@@ -63,47 +63,65 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
   * Tunai kurang dari total tagihan, maka diminta masukkan nominal ulang
   * Transaksi gagal, tidak disimpan sebagai berhasil dan nota tidak dibuat.
 
-##### **Fitur Fungsional Utama 2: Manajemen Stok Deterjen / Pewangi**
+##### **Fitur Fungsional Utama 2: Pengelolaan stok barang**
 
-- **Input:** 1. Berat cucian (kg) 2. Takaran per kg 3. Batas ROP 4. Data restock: jumlah, tanggal, dan supplier
+* **Input:**
+  * Stok awal barang (detergen dan pewangi), dalam ml
+  * Takaran pemakaian per kg cucian (1 kg membutuhkan 10 ml)
+  * Batas minimum pemakaian stok (500 ml)
+  * Berat cucian (kg) yang masuk dari transaksi berhasil
+  * Jumlah restok (ml)
 
-- **Processing:** 1. Mulai 2. Input transaksi berat cucian per kg 3. Jika berhasil langsung hitung konsumsi per kg dikali takaran per kg 4. Jika tidak berhasil maka stok tidak berubah 5. Hitung konsumsi per kg dikali takaran deterdper kg 6. Jika stok deterjen/pewangi cukup maka lanjut lalu potong stok per kg dikali takaran per kg 7. Jika stok deterjen/pewangi tidak cukup maka catat kekurangan stok dan beri peringatan 8. Cek sisa deterjen/pewangi 9. Jika stok deterjen/pewangi masih ada maka lanjut kebawah dan transaksi selesai 10. Jika stok deterjen/pewangi menipis maka kirim notifikasi hanya sekali 11. Terima notifikasi stok deterjen/pewangi menipis 11. Catat restock yaitu jumlah, tanggal, dan supplier 12. Tambah stok deterjen/pewangi 13. Status aman dan reset notifikasi 14. Selesai
+- **Processing:** 1. Mulai 2. Input stok awal barang, takaran per kg dan batas minimum stok 3. Jika transaksi tidak berhasil, stok tidak berubah 4. Hitung pemakaian : berat cucian x takaran per kg 5. Jika stok kurang dari pemakaian maka tampilkan "stok tidak cukup" 6. Kurangi stok : stok baru = stok lama - pemakaian 7. Cek status : jika stok kurang dari atau sama dengan 500 ml, tampilkan "stok menipis" 8. Sistem menyarankan restok 9. Input jumlah restok sesuai ml yang dibutuhkan 10. Sistem menampilkan status "Restok Berhasil" 11. Selesai
 
-- **Output:** 1. Notifikasi stok menipis 2. Peringatan kekurangan stok 3. Catatan restock 4. Informasi status stok
+- **Output:**
+  * 1. Notifikasi stok menipis
+  * 2. Peringatan kekurangan stok
+  * 3. Catatan restock
+  * 4. Informasi status stok
 
 - **Storage:**
   * Data stok
   * Data restock
+  * Data pemakaian stok
   
 - **Control (Error Handling):**
   * Stok tidak berubah jika transaksi tidak berhasil
-  * Stok menipis tidak akan dikurangi sampai minus, akan diberikan peringatan/ notifikasi
+  * Stok menipis tidak akan dikurangi sampai habis, akan diberikan peringatan / notifikasi
   * Memastikan restock di isi dengan benar
+  * Mencegah pencatatan transaksi ganda 
 
-##### **Fitur Fungsional Utama 2: Rekap Harian**
+##### **Fitur Fungsional Utama 2: Rekapitulasi keuangan**
 
--**Input:** 1. Tanggal 2. Data transaksi dengan kriteria status berhasil dan per shift 3. Data hasil ringkasan : omzet, tunai vs QRIS, kas, total kg, dan jumlah transaksi
+-**Input:** 
+ * 1. Tanggal transaksi hari ini
+ * 2. Data transaksi dengan kriteria status berhasil sesuai tanggal rekap 
+ * 3. Data pemakaian stok harian
+ * 4. Data restok harian
+ * 5. jumlah uang tunai 
 
--**Processing:** 1. Mulai 2. Buka rekap harian lalu pilih tanggal 3. Ambil data transaksi dengan status berhasil, per sift 4. Hitung seluruh ringkas omzet, tunai, QRIS, total kg, dan jumlah transaksi 5. Susun laporan rekap 6. Lihat hasil rekap lalu periksa omzet dan kas 6. Kemudian jika perlu dicetak dibuat dokumen cetak format rekap harian 7. Jika tidak, hanya dilihat saja 8. Terima cetakan lalu bagikan ke pemilik usaha 9. Selesai
+* **Processing:** 1. Mulai 2. Input tanggal rekap transaksi 3. Sistem mengambil data transaksi berstatus berhasil 4. Input jumlah total pemasukan harian sesuai metode pembayaran (tunai dan QRIS) 5. Menghitung total biaya restok harian 6. Tampilkan rekap berhasil  7. Sistem menyusun rekap keuangan dan pemakaian stok harian 8. Selesai 
   
--**Output:** 1. Laporan rekap harian 2. Dokumen cetak
+* **Output:** 
+  * 1. Laporan rekapitulasi keuangan
+  * 2. Rincian total pengeluaran restok
 
--**Storage:**
- * Data transaksi
- * Data Rekap
--**Control (Error Handling):**
- * Salah input tanggal akan ditolak
- * Data transaksi belum ada maka rekap tidak dibuat
- * Transaksi dibatalkan tidak dihitung dalam rekap
- * Omzet harus mencakup tunai + QRIS
-   
+* **Storage:**
+  * Data transaksi
+  * Data rekap keuangan
+  * Data stok dan restok
+
+* **Control (Error Handling):**
+  * Salah input tanggal akan ditolak
+  * Data transaksi belum ada maka rekap tidak dibuat
+  * Transaksi dibatalkan tidak dihitung dalam rekap
+  * Omzet harus mencakup tunai + QRIS
 
 
 #### **4\. DIAGRAM ALIR (FLOWCHART) LOGIKA PROGRAM**
 
 _Petunjuk: Gambarkan diagram alir terstruktur menggunakan simbol standar (Persegi Panjang = Proses, Belah Ketupat = Keputusan IF-ELSE, Jajar Genjang = Input/Output, Oval = Start/End). Lampirkan hasil gambaran digital/foto kertas A3 di bawah ini._
 
-([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/de657aa6b5770828e41a224c0ddf0f7b655c56bc/starter-pack/assets/flowchart.png))
 
 
 
@@ -113,7 +131,6 @@ Tuliskan kode semu terstruktur (_pseudocode_) untuk modul logika utama solusi An
 
 
 
-
 
 ### **CHECKLIST REFLEKSI & PENGESAHAN WS07**
 
