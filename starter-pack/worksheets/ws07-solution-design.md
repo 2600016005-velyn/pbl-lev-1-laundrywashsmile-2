@@ -93,12 +93,12 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 ##### **Fitur Fungsional Utama 2: Rekapitulasi keuangan**
 
--**Input:** 
- * 1. Tanggal transaksi hari ini
- * 2. Data transaksi dengan kriteria status berhasil sesuai tanggal rekap 
- * 3. Data pemakaian stok harian
- * 4. Data restok harian
- * 5. jumlah uang tunai 
+* **Input:** 
+  * 1. Tanggal transaksi hari ini
+  * 2. Data transaksi dengan kriteria status berhasil sesuai tanggal rekap 
+  * 3. Data pemakaian stok harian
+  * 4. Data restok harian
+  * 5. jumlah uang tunai 
 
 * **Processing:** 1. Mulai 2. Input tanggal rekap transaksi 3. Sistem mengambil data transaksi berstatus berhasil 4. Input jumlah total pemasukan harian sesuai metode pembayaran (tunai dan QRIS) 5. Menghitung total biaya restok harian 6. Tampilkan rekap berhasil  7. Sistem menyusun rekap keuangan dan pemakaian stok harian 8. Selesai 
   
