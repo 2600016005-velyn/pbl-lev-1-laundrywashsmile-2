@@ -123,6 +123,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 _Petunjuk: Gambarkan diagram alir terstruktur menggunakan simbol standar (Persegi Panjang = Proses, Belah Ketupat = Keputusan IF-ELSE, Jajar Genjang = Input/Output, Oval = Start/End). Lampirkan hasil gambaran digital/foto kertas A3 di bawah ini._
 
 ([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/f71cbca5b6cbd0cec9b7963a1c4df76926b0d5b2/starter-pack/assets/FLOWCHART%20FINAL%20PBL%20USER%20STORY%201.drawio.png))
+([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/a698acd42b6b01aa3a03e984502ca85fea3d066f/starter-pack/assets/FLOWCHART%20FINAL%20PBL%20USER%20STORY%202.drawio.png))
 
 
 #### **5\. PSEUDOCODE TERSTRUKTUR (INDEPENDEN TEKNOLOGI)**
@@ -134,13 +135,14 @@ Tuliskan kode semu terstruktur (_pseudocode_) untuk modul logika utama solusi An
 
 ### **CHECKLIST REFLEKSI & PENGESAHAN WS07**
 
-- \[ X \] Arsitektur 4 lapisan SI telah terdefinisi konsisten.
-- \[ X \] Tabel IPO mencakup kriteria Storage dan Control (penanganan eror).
-- \[ X \] Flowchart menggambarkan logika percabangan (IF-ELSE) dan perulangan (Loops) tanpa infinite loop.
-- \[ X \] Pseudocode terstruktur dengan rapi dan independen terhadap bahasa pemrograman.
-- \[ X \] Form TPL-07 (AI Usage Disclosure & Verification Note) telah dilampirkan.
+- [ ] Arsitektur 4 lapisan SI telah terdefinisi konsisten.
+- [ ] Tabel IPO mencakup kriteria Storage dan Control (penanganan eror).
+- [ ] Flowchart menggambarkan logika percabangan (IF-ELSE) dan perulangan (Loops) tanpa infinite loop.
+- [ ] Pseudocode terstruktur dengan rapi dan independen terhadap bahasa pemrograman.
+- [ ] Form TPL-07 (AI Usage Disclosure & Verification Note) telah dilampirkan.
 
 Tanggal Pengesahan: 06 November 2026  
 Tanda Tangan Phase Lead 4 (Design): Aulia Safitri — 2600016030 ([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/f453989b4b9d7aba6ae867b69eb74bd167c3c803/starter-pack/assets/WhatsApp%20Image%202026-12-06%20at%2012.30.31.jpeg))
 
-Tanda Tangan Dosen Pembimbing / Coach: Imam Azhari, S.Si., M.Cs. \[ X \] Approved
+- Tanda Tangan Dosen Pembimbing /Coach: ________ Imam Azhari, S.Si., M.Cs. 
+- [  ] Approved
