@@ -48,7 +48,7 @@ Petakan minimal **3 User Story Utama** yang langsung menjawab akar masalah pada 
 #### **User Story 3 Rekapitulasi keuangan**
 
 - **Sebagai (As a):**  staf (Ibu Nandya)
-- **Saya ingin (I want to):** Memasukan pembayaran tunai dan QRIS dengan mudah serta terjumlahkan secara langsung
+- **Saya ingin (I want to):** Memasukan pembayaran tunai dan QRIS dengan mudah serta terjumlahkan secara langsung.
 
 
 - **Sehingga (So that):** Proses rekapitulasi keuangan harian jauh lebih cepat tanpa harus menghitung manual satu-persatu.
@@ -61,7 +61,7 @@ Susun kriteria penerimaan terstruktur untuk **User Story 1** (mencakup Skenario 
 
 - **Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih tunai
 - **Ketika (When):** Kasir memasukkan nominal Rp. 25.000
-- **Maka (Then):** Sistem secara otomatis menampilkan "transaksi berhasil"
+- **Maka (Then):** Sistem secara otomatis menampilkan "TRANSAKSI BERHASIL"
 
 #### **Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**
 
@@ -76,7 +76,7 @@ Susun kriteria penerimaan terstruktur untuk **User Story 1** (mencakup Skenario 
 - **Hasil Konfirmasi User Story:  
   **\[ X \] Seluruh User Story disetujui mitra  
   \[ √ \] Terdapat penyesuaian/revisi kebutuhan:  
-  Catatan Validasi Lapangan: staf menyetujui dari projek yang kami buat tapi Mitra kami menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
+  Catatan Validasi Lapangan: Staf menyetujui dari projek yang kami buat tapi Mitra kami menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).
 
 ### **6\. Verifikasi Integritas AI (TPL-07) & Pengesahan**
 
