@@ -122,7 +122,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
 
 _Petunjuk: Gambarkan diagram alir terstruktur menggunakan simbol standar (Persegi Panjang = Proses, Belah Ketupat = Keputusan IF-ELSE, Jajar Genjang = Input/Output, Oval = Start/End). Lampirkan hasil gambaran digital/foto kertas A3 di bawah ini._
 
-
+([image](https://github.com/2600016005-velyn/pbl-lev-1-laundrywashsmile-2/blob/f71cbca5b6cbd0cec9b7963a1c4df76926b0d5b2/starter-pack/assets/FLOWCHART%20FINAL%20PBL%20USER%20STORY%201.drawio.png))
 
 
 #### **5\. PSEUDOCODE TERSTRUKTUR (INDEPENDEN TEKNOLOGI)**
