@@ -72,7 +72,7 @@ Petakan solusi Anda ke dalam 4 lapisan arsitektur terintegrasi:
   * Berat cucian (kg) yang masuk dari transaksi berhasil
   * Jumlah restok (ml)
 
-- **Processing:** 1. Mulai 2. Input stok awal barang, takaran per kg dan batas minimum stok 3. Jika transaksi tidak berhasil, stok tidak berubah 4. Hitung pemakaian : berat cucian x takaran per kg 5. Jika stok kurang dari pemakaian maka tampilkan "stok tidak cukup" 6. Kurangi stok : stok baru = stok lama - pemakaian 7. Cek status : jika stok kurang dari atau sama dengan 500 ml, tampilkan "stok menipis" 8. Sistem menyarankan restok 9. Input jumlah restok sesuai ml yang dibutuhkan 10. Sistem menampilkan status "Restok Berhasil" 11. Selesai
+- **Processing:** 1. Mulai 2. Input stok awal barang, takaran per kg, batas minimum stok dan berat cucian 3. Jika transaksi tidak berhasil, stok tidak berubah 4. Hitung pemakaian : berat cucian x takaran per kg 5. Cek status : jika stok kurang dari atau sama dengan 500 ml, tampilkan "stok menipis" 6. Input jumlah restok sesuai ml yang dibutuhkan 10. Sistem menampilkan status "Restok Berhasil"  6. restok berhasil lalu kurangi stok = stok - pemakaian 7. stok berkurang 8. Selesai
 
 - **Output:**
   * 1. Notifikasi stok menipis
