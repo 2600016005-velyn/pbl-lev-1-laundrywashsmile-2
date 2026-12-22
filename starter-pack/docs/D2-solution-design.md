@@ -1,8 +1,13 @@
 # D2 — System & Solution Design
 
-**Project**: Digital Problem Framing Mini Project — [Wash Smile Laundry]
-**Tim**: [Aulia Safitri (2600016030), Difa Lilensia (2600016041), Fira Safitri (2600016042), Ni'mah Laeli Sundari (2600016004), Felyna Irma Najwa (2600016005)] | **Tanggal**: [11-11-2026] | **Versi**: [v1.0]
-**Template**: TPL-02
+**Project**: Digital Problem Framing Mini Project — Wash Smile Laundry
+- **Tim**:
+|---|---|---|---|---|
+| **Anggota 1** | **Anggota 2** | **Anggota 3** | **Anggota 4** | **Anggota 5** |
+| Aulia Safitri (2600016030) | Difa Lilensia (2600016041) | Fira Safitri (2600016042) | Ni'mah Laeli Sundari (2600016004) | Felyna Irma Najwa (2600016005) |
+- **Tanggal**: 11-11-2026
+- **Versi**: v1.0
+- **Template**: TPL-02
 
 > **Petunjuk**: Hapus teks dalam `[...]` setelah diisi.
 > Worksheet terkait: WS05, WS06, WS07
@@ -13,17 +18,29 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| 1 | Sebagai [kasir], saya ingin [mencatat transaksi laundry secara digital, memvalidasi batas kapasitas mesin (maksimal 8 kg per mesin dan satu pelanggan per mesin), serta menghitung total tagihan dan kembalian secara otomatis] sehingga [waktu pelayanan berkurang dari 60–90 detik menjadi kurang dari 30 detik per pelanggan dan risiko kesalahan perhitungan menurun]. | [Tinggi] |
-| 2 | | |
-| 3 | | |
+| **User Story 1 Pembukuan dan Pembayaran** | Sebagai (As a): staff Shift Wash Smile Laundry, Saya ingin (I want to): mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga (So that): waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik.| Tinggi |
+| 2 | **User Story 2 stok barang**|Sebagai (As a) : staff laundry, Saya ingin (I want to):memantau persediaan stok bahan baku (deterjen cair dan pewangi laundry) yang terpotong otomatis secara real-time berdasarkan beban berat cucian setiap transaksi berhasil, serta menerima notifikasi peringatan jika stok menipis di bawah ambang batas minimum (reorder point) Sehingga (So that): operasional pencucian tidak pernah terhenti akibat kehabisan bahan baku mendadak, pengadaan stok mandiri lebih terkontrol, dan selisih pencatatan stok bulanan dapat ditekan dari 3% menjadi di bawah 1%.
+|
+| 3 |**User Story 3 pengambilan pakaian**
+
+- **Sebagai (As a):** staff Usaha Wash Smile Laundry (Ibu Nandya Aripta Sukma Yanti)
+- **Saya ingin (I want to):** melihat dan mencetak ringkasan laporan rekapitulasi harian (total omzet uang masuk, rincian pembayaran tunai vs QRIS, total akumulasi berat cucian kg, dan jumlah transaksi yang diproses per shift) secara otomatis melalui sistem
+- **Sehingga (So that):** pemilik dan staf tidak perlu lagi merekap tumpukan nota kertas fisik dan menghitung buku kas secara manual selama 10–30 menit setiap malam saat penutupan toko.
+ | |
 | 4 | *(tambah jika perlu)* | |
 
 ## 2. Kriteria Penerimaan
 
 | # | Kriteria Penerimaan (terukur & dapat diuji) |
 |---|---|
-| 1 | [Kondisi yang dapat diperiksa, mis. "sistem menampilkan total dalam < 30 detik"] |
-| 2 | |
+| 1 |**Skenario 1A: Transaksi Penjualan Berhasil (Happy Path)**| [Diberikan (Given):** Kasir berada pada layar menu transaksi utama aplikasi CLI Wash Smile Laundry, stok deterjen dan pewangi tersedia mencukupi (deterjen > 5.000 ml), dan tarif layanan Reguler Cuci-Setrika adalah Rp 4.500/kg.
+- **Ketika (When):** Kasir menginput nama pelanggan "Fira", nomor HP "081234567890", memilih jenis layanan "1. Cuci Setrika Reguler", memasukkan berat cucian "4.5" kg (sesuai batas kapasitas mesin <= 8 kg), serta memasukkan nominal pembayaran tunai Rp 25.000 (total tagihan Rp 20.250).
+- **Maka (Then):** Sistem memvalidasi transaksi berhasil, menampilkan struk bukti pembayaran digital di layar dengan nomor ID Transaksi (misal: TRX-001), rincian tagihan Rp 20.250, uang bayar Rp 25.000, uang kembalian Rp 4.750, memotong stok deterjen otomatis sebanyak 450 ml (100 ml/kg), dan menyimpan rekaman transaksi ke file data transaksi.csv.
+] |
+| 2 |**Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**|[Diberikan (Given):** kasir memproses transaksi laundry kiloan dengan total tagihan yang dihitung sistem sebesar Rp 36.000 (untuk paket cucian reguler 8.0 kg) pada sistem kasir Wash Smile Laundry.
+- **Ketika (When):** Kasir memasukkan nominal pembayaran tunai sebesar Rp 30.000 (atau jika kasir menginput berat beban cucian melebihi batas maksimal 8.0 kg dalam satu mesin tanpa split nota).
+- **Maka (Then):** Sistem menolak proses penyimpanan transaksi, menampilkan pesan peringatan eror: "ERROR: Nominal pembayaran kurang Rp 6.000! Transaksi dibatalkan / silakan input ulang nominal yang valid", data transaksi tidak disimpan ke file database, dan persediaan stok deterjen tidak berkurang.
+] |
 | 3 | |
 
 ## 3. Success Metrics
@@ -37,7 +54,7 @@
 
 ### 4.1 Konsep Solusi (ringkasan)
 
-Prototipe CLI berbasis Python membantu kasir mencatat transaksi laundry, menghitung tagihan dan kembalian, memeriksa kapasitas mesin, serta memperbarui catatan transaksi dan stok bahan baku melalui file CSV.
+Prototipe CLI berbasis Python mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik yang lebih membantu kasir untuk lebih cepat menyelesaikan transaksi ke file data transaksi.csv.
 
 ### 4.2 Peta Komponen (IPO)
 
@@ -203,7 +220,7 @@ if __name__ == '__main__':
 
 - **Tanggal validasi**: [21-10-2026]
 - **Feedback pemilik**: [Pemilik menyetujui seluruh kebutuhan fungsional (pencatatan transaksi kasir, pembatasan beban 8 kg per mesin cuci, pemotongan stok deterjen otomatis, dan laporan rekap omzet harian). Mitra menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).]
-- **Perubahan setelah validasi**: [...]
+- **Perubahan setelah validasi**: [23-11-2026]
 
 ---
 
