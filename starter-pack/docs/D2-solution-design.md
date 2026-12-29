@@ -18,28 +18,37 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| **User Story 1 Pembukuan dan Pembayaran** | Sebagai (As a): staff Shift Wash Smile Laundry, Saya ingin (I want to): mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga (So that): waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik.| Tinggi |
-| 2 | **User Story 2 stok barang**|Sebagai (As a) : staff laundry, Saya ingin (I want to):memantau persediaan stok bahan baku (deterjen cair dan pewangi laundry) yang terpotong otomatis secara real-time berdasarkan beban berat cucian setiap transaksi berhasil, serta menerima notifikasi peringatan jika stok menipis di bawah ambang batas minimum (reorder point) Sehingga (So that): operasional pencucian tidak pernah terhenti akibat kehabisan bahan baku mendadak, pengadaan stok mandiri lebih terkontrol, dan selisih pencatatan stok bulanan dapat ditekan dari 3% menjadi di bawah 1%.
-|
-| 3 |**User Story 3 pengambilan pakaian**
+| 1 | **User Story 1 Pembukuan dan Pembayaran** |   **Sebagai (As a):** staf (Ibu Nandya)
 
-- **Sebagai (As a):** staff Usaha Wash Smile Laundry (Ibu Nandya Aripta Sukma Yanti)
-- **Saya ingin (I want to):** melihat dan mencetak ringkasan laporan rekapitulasi harian (total omzet uang masuk, rincian pembayaran tunai vs QRIS, total akumulasi berat cucian kg, dan jumlah transaksi yang diproses per shift) secara otomatis melalui sistem
-- **Sehingga (So that):** pemilik dan staf tidak perlu lagi merekap tumpukan nota kertas fisik dan menghitung buku kas secara manual selama 10–30 menit setiap malam saat penutupan toko.
- | |
+Saya ingin (I want to): Mencatat data pelanggan lebih cepat dan praktis dengan berat maksimal 8kg per-mesin.
+
+Sehingga (So that): Saya tidak perlu repot menulis di nota berlapis dan meminalisir kesalahan pencacatan data pelanggan.| Tinggi |
+| 2 | **User Story 2 stok barang**|   **Sebagai (As a) :**  staf (Ibu Nandya)
+
+Saya ingin (I want to): Ikut berkonstribusi dalam proses penyentokan barang dan melihat secara lansung agar mengetahui jika stok berkurang.
+
+Sehingga (So that): Saya tahu sisa stok yang masih tersedia agar saya bisa segera menyiapkan daftar stok barang sebelum habis saat sedang banyak cucian.
+| sedang |
+
+| 3 |**User Story 3 pengambilan pakaian**| **Sebagai (As a):**  staf (Ibu Nandya)
+
+Saya ingin (I want to): Memasukan pembayaran tunai dan QRIS dengan mudah serta terjumlahkan secara langsung.
+
+Sehingga (So that): Proses rekapitulasi keuangan harian jauh lebih cepat tanpa harus menghitung manual satu-persatu.
+ | sedang |
 | 4 | *(tambah jika perlu)* | |
 
 ## 2. Kriteria Penerimaan
 
 | # | Kriteria Penerimaan (terukur & dapat diuji) |
 |---|---|
-| 1 |**Skenario 1A: Transaksi Penjualan Berhasil (Happy Path)**| [Diberikan (Given):** Kasir berada pada layar menu transaksi utama aplikasi CLI Wash Smile Laundry, stok deterjen dan pewangi tersedia mencukupi (deterjen > 5.000 ml), dan tarif layanan Reguler Cuci-Setrika adalah Rp 4.500/kg.
-- **Ketika (When):** Kasir menginput nama pelanggan "Fira", nomor HP "081234567890", memilih jenis layanan "1. Cuci Setrika Reguler", memasukkan berat cucian "4.5" kg (sesuai batas kapasitas mesin <= 8 kg), serta memasukkan nominal pembayaran tunai Rp 25.000 (total tagihan Rp 20.250).
-- **Maka (Then):** Sistem memvalidasi transaksi berhasil, menampilkan struk bukti pembayaran digital di layar dengan nomor ID Transaksi (misal: TRX-001), rincian tagihan Rp 20.250, uang bayar Rp 25.000, uang kembalian Rp 4.750, memotong stok deterjen otomatis sebanyak 450 ml (100 ml/kg), dan menyimpan rekaman transaksi ke file data transaksi.csv.
+| 1 |**Skenario 1A: Transaksi Penjualan Berhasil (Happy Path)**| [Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih tunai
+**Ketika (When):** Kasir memasukkan nominal Rp. 25.000
+**Maka (Then):** Sistem secara otomatis menampilkan "TRANSAKSI BERHASIL"
 ] |
-| 2 |**Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**|[Diberikan (Given):** kasir memproses transaksi laundry kiloan dengan total tagihan yang dihitung sistem sebesar Rp 36.000 (untuk paket cucian reguler 8.0 kg) pada sistem kasir Wash Smile Laundry.
-- **Ketika (When):** Kasir memasukkan nominal pembayaran tunai sebesar Rp 30.000 (atau jika kasir menginput berat beban cucian melebihi batas maksimal 8.0 kg dalam satu mesin tanpa split nota).
-- **Maka (Then):** Sistem menolak proses penyimpanan transaksi, menampilkan pesan peringatan eror: "ERROR: Nominal pembayaran kurang Rp 6.000! Transaksi dibatalkan / silakan input ulang nominal yang valid", data transaksi tidak disimpan ke file database, dan persediaan stok deterjen tidak berkurang.
+| 2 |**Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**|[Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih QRIS
+**Ketika (When):** Pelanggan melakukan scan QRIS tetapi memasukkan nominal Rp. 25.000
+**Maka (Then):** Sistem secara otomatis menolak dan menampilkan "GAGAL"
 ] |
 | 3 | |
 
@@ -47,14 +56,14 @@
 
 | Metrik | Baseline (Sekarang) | Target | Cara Mengukur |
 |---|---|---|---|
-| [Durasi pelayanan transaksi per pelanggan] | [60-90 detik] | [<30 detik] | [Stopwatch sampel 10 transaksi kasir] |
-| [Durasi rekapitulasi harian pemilik] | [10-30 menit] | [<5 menit] | [Uji coba langsung eksekusi fitur rekapitulasi harian] |
+| [Durasi pelayanan transaksi per pelanggan] | [1,5 menit sampai 2 menit /pelanggan] | [< 1,5 menit / pelanggan] | [Mengunakan stopwach waktu observasi pelayanan per pelanggan] |
+| [Durasi rekapitulasi harian pemilik] | [ - ] | [ < 8 menit/per-pelanggan] | [ - ] |
 
 ## 4. Desain Solusi
 
 ### 4.1 Konsep Solusi (ringkasan)
 
-Prototipe CLI berbasis Python mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga waktu pelayanan di meja kasir berkurang drastis dari 60–90 detik menjadi < 30 detik per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian fisik yang lebih membantu kasir untuk lebih cepat menyelesaikan transaksi ke file data transaksi.csv.
+Prototipe CLI berbasis Python mencatat transaksi penerimaan laundry kiloan dan satuan secara digital, memvalidasi batas kapasitas mesin cuci (maksimal 8 kg per mesin sesuai aturan 1 mesin 1 pelanggan), serta menghitung otomatis total tagihan tarif layanan dan uang kembalian secara presisi, Sehingga waktu pelayanan di meja kasir berkurang drastis dari 1,5 -2 menit menjadi < 1,5 menit per pelanggan, serta mengeliminasi risiko kesalahan perhitungan tarif maupun uang kembalian.
 
 ### 4.2 Peta Komponen (IPO)
 
@@ -64,10 +73,31 @@ Input  ──▶  Proses  ──▶  Output
   └───── Data/Penyimpanan ────┘
 ```
 
-- **Input**: [ID Transaksi (auto-generate TRX-XXX), Nama Pelanggan, Nomor HP/WhatsApp, Pilihan Kode Layanan (1: Cuci Setrika Reguler Rp 4.500/kg; 2: Setrika Saja Rp 3.500/kg; 3: Cuci Kering Rp 3.000/kg; 4: Express Cuci Setrika Rp 7.000/kg), Berat Cucian (kg), Nominal Uang Pembayaran Tunai (Rp).]
-- **Proses**: [(1) Validasi berat cucian: jika berat_kg > 8.0 kg, berikan peringatan aturan 1 mesin 1 pelanggan (maks 8 kg) dan sarankan split 2 nota; (2) Hitung subtotal = berat_kg * tarif_layanan; (3) Cek nominal pembayaran: validasi uang_bayar >= subtotal; hitung uang_kembali = uang_bayar - subtotal; (4) Hitung konsumsi bahan baku: deterjen_terpakai = berat_kg * 100 ml, pewangi_terpakai = berat_kg * 50 ml; (5) Potong sisa stok pada data persediaan; (6) Generate record transaksi baru dengan timestamp.]
-- **Output**: [Struk Nota Digital pada layar terminal kasir (menampilkan ID Transaksi, Tanggal/Jam, Nama Pelanggan, Jenis Layanan, Berat Cucian, Total Tagihan, Uang Bayar, Kembalian, Status "Dalam Proses Pencucian"), serta notifikasi peringatan jika sisa stok deterjen/pewangi mendekati batas minimum.]
-- **Data/Penyimpanan**: [Menambahkan baris rekaman baru ke file data transaksi.csv (Append mode), dan memperbarui sisa volume deterjen dan pewangi pada file stok_bahan.csv (Overwrite mode).]
+- **Input**: [Data pelanggan : Nama, No HP.
+Data transaksi & layanan : Berat cucian (kg), jenis layanan (complete / tidak), jasa setrika (5 jam : Rp. 8.000/ kg, 1 hari : Rp. 4.500/ kg, 2 hari : Rp. 4.000/ kg), serta batas kapasitas mesin (maksimal 8 kg).]
+
+- **Proses**: [1. Mulai 2. Input data pelanggan 3. Input data transaksi & layanan 4. Sistem mengecek batas kapasitas mesin (maksimal 8 kg per mesin) 5. Memilih metode pembayaran (tunai / QRIS) 6. Sistem menghitung total tagihan secara otomatis 7. Sistem menyimpan data transaksi ke dalam rekapitulasi keuangan 8. Selesai.]
+
+- 
+- **Output**: [Total tagihan yang harus dibayar pelanggan
+Informasi pembagian muatan mesin
+Info kembalian (jika membayar tunai) atau status pembayaran QRIS (berhasil / dibatalkan jika tidak berhasil).
+Nota / struk transaksi
+**Storage:**
+
+Data pelanggan
+Data transaksi (riwayat pesanan)
+Data pembayaran
+Nota / struk.]
+
+**Control (Error Handling):**
+
+Nama dan No HP tidak boleh kosong
+Berat(kg) harus bilangan bulat
+Berat lebih dari 8 kg harus dibagi ke mesin lain
+Tunai kurang dari total tagihan, maka diminta masukkan nominal ulang
+Transaksi gagal, tidak disimpan sebagai berhasil dan nota tidak dibuat.
+
 
 ### 4.3 Flowchart & Pseudocode
 
@@ -221,7 +251,6 @@ if __name__ == '__main__':
 - **Tanggal validasi**: [21-10-2026]
 - **Feedback pemilik**: [Pemilik menyetujui seluruh kebutuhan fungsional (pencatatan transaksi kasir, pembatasan beban 8 kg per mesin cuci, pemotongan stok deterjen otomatis, dan laporan rekap omzet harian). Mitra menekankan bahwa pembayaran harus di awal (kasir tidak memproses cucian jika belum lunas tunai/QRIS).]
 - **Perubahan setelah validasi**: [23-11-2026]
-
 ---
 
 **Status**: ⬜ Draf → ⬜ Review Tim → ⬜ Validasi Pemilik → ⬜ Final (GATE 1)
