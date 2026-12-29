@@ -18,7 +18,8 @@
 
 | # | User Story | Prioritas |
 |---|---|---|
-| 1 | **User Story 1 Pembukuan dan Pembayaran** |   **Sebagai (As a):** staf (Ibu Nandya)
+| 1 | **User Story 1 Pembukuan dan Pembayaran** |   
+**Sebagai (As a):** staf (Ibu Nandya)
 
 Saya ingin (I want to): Mencatat data pelanggan lebih cepat dan praktis dengan berat maksimal 8kg per-mesin.
 
@@ -27,14 +28,14 @@ Sehingga (So that): Saya tidak perlu repot menulis di nota berlapis dan meminali
 
 Saya ingin (I want to): Ikut berkonstribusi dalam proses penyentokan barang dan melihat secara lansung agar mengetahui jika stok berkurang.
 
-Sehingga (So that): Saya tahu sisa stok yang masih tersedia agar saya bisa segera menyiapkan daftar stok barang sebelum habis saat sedang banyak cucian.
+Sehingga (So that): Saya tahu sisa stok yang masih tersedia agar saya bisa segera menyiapkan daftar stok barang sebelum habis saat sedang banyak cucian.|
 | sedang |
 
 | 3 |**User Story 3 pengambilan pakaian**| **Sebagai (As a):**  staf (Ibu Nandya)
 
 Saya ingin (I want to): Memasukan pembayaran tunai dan QRIS dengan mudah serta terjumlahkan secara langsung.
 
-Sehingga (So that): Proses rekapitulasi keuangan harian jauh lebih cepat tanpa harus menghitung manual satu-persatu.
+Sehingga (So that): Proses rekapitulasi keuangan harian jauh lebih cepat tanpa harus menghitung manual satu-persatu.|
  | sedang |
 | 4 | *(tambah jika perlu)* | |
 
@@ -44,12 +45,10 @@ Sehingga (So that): Proses rekapitulasi keuangan harian jauh lebih cepat tanpa h
 |---|---|
 | 1 |**Skenario 1A: Transaksi Penjualan Berhasil (Happy Path)**| [Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih tunai
 **Ketika (When):** Kasir memasukkan nominal Rp. 25.000
-**Maka (Then):** Sistem secara otomatis menampilkan "TRANSAKSI BERHASIL"
-] |
+**Maka (Then):** Sistem secara otomatis menampilkan "TRANSAKSI BERHASIL"] |
 | 2 |**Skenario 1B: Penanganan Pembayaran Kurang / Overload Beban Mesin (Exception Path)**|[Diberikan (Given):** Total tagihan adalah Rp. 30.000, metode yang dipilih QRIS
 **Ketika (When):** Pelanggan melakukan scan QRIS tetapi memasukkan nominal Rp. 25.000
-**Maka (Then):** Sistem secara otomatis menolak dan menampilkan "GAGAL"
-] |
+**Maka (Then):** Sistem secara otomatis menolak dan menampilkan "GAGAL"] |
 | 3 | |
 
 ## 3. Success Metrics
